@@ -1,0 +1,10 @@
+/* Match the homepage's restrained opacity and 14px entrance, without layout changes. */
+.page-motion{transition:opacity .5s ease var(--page-enter-delay,0ms),transform .5s cubic-bezier(.2,.65,.3,1) var(--page-enter-delay,0ms)}
+html.page-effects-on .page-motion.is-pending{opacity:0;transform:translateY(14px)}
+.page-motion.is-shown{opacity:1;transform:none}
+.page-image-hover{overflow:hidden}
+.page-image-hover>img{transition:transform .5s cubic-bezier(.2,.65,.3,1)}
+@media(hover:hover) and (pointer:fine){.page-image-hover:hover>img{transform:scale(1.02)}}
+.page-image-hover:focus-visible>img{transform:scale(1.02)}
+@media(prefers-reduced-motion:reduce){.page-motion,html.page-effects-on .page-motion.is-pending{opacity:1;transform:none;transition:none}.page-image-hover>img{transition:none}.page-image-hover:hover>img,.page-image-hover:focus-visible>img{transform:none}}
+@media print{.page-motion,html.page-effects-on .page-motion.is-pending{opacity:1!important;transform:none!important;transition:none!important}}
