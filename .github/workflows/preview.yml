@@ -1,0 +1,41 @@
+name: Publish Eyetell preview
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: eyetell-preview-pages
+  cancel-in-progress: false
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publish.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check preview index controls
+        run: |
+          python3 - <<'PYCODE'
+          from pathlib import Path
+          files=list(Path('public').rglob('*.html'))
+          assert len(files)>=27
+          for page in files:
+              assert 'noindex,nofollow' in page.read_text(), page
+          assert 'Disallow: /' in Path('public/robots.txt').read_text()
+          assert not list(Path('public').glob('sitemap*.xml'))
+          assert len(list(Path('public/assets').glob('*'))) >= 270
+          assert Path('public/assets/hero-desktop-1920.mp4').stat().st_size > 20000000
+          print('Preview exclusion checks passed')
+          PYCODE
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: public
+      - name: Publish preview
+        id: publish
+        uses: actions/deploy-pages@v5
