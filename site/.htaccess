@@ -1,0 +1,55 @@
+# Static HTML deployment. Merge host settings carefully when importing into WordPress.
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+<IfModule mod_deflate.c>
+AddOutputFilterByType DEFLATE text/html text/plain text/css text/javascript application/javascript application/json application/ld+json application/xml text/xml application/manifest+json
+</IfModule>
+<IfModule mod_headers.c>
+<FilesMatch "\.(?:css|js)$">
+Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+<FilesMatch "\.(?:webp|png|ico)$">
+Header set Cache-Control "public, max-age=86400, must-revalidate"
+</FilesMatch>
+<FilesMatch "\.(?:mp4)$">
+Header set Cache-Control "public, max-age=86400, must-revalidate"
+</FilesMatch>
+<FilesMatch "\.(?:html|xml|webmanifest)$">
+Header set Cache-Control "public, max-age=0, must-revalidate"
+</FilesMatch>
+Header always set X-Content-Type-Options "nosniff"
+</IfModule>
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.eyetell\.com\.au$ [NC]
+RewriteRule ^ https://eyetell.com.au%{REQUEST_URI} [R=301,L,NE]
+RewriteCond %{THE_REQUEST} \s/+[^\s?]*index\.html(?:[?\s]) [NC]
+RewriteRule ^(.*/)?index\.html$ /$1 [R=301,L,NE]
+RewriteRule ^about\.html$ /about/ [R=301,L,NE]
+RewriteRule ^blue\-economy\-crc\-corporate\-overview\-video\.html$ /blue-economy-crc-corporate-overview-video/ [R=301,L,NE]
+RewriteRule ^bni\-awards\-night\.html$ /bni-awards-night/ [R=301,L,NE]
+RewriteRule ^brisbane\.html$ /locations/brisbane/ [R=301,L,NE]
+RewriteRule ^contact\.html$ /contact/ [R=301,L,NE]
+RewriteRule ^cookies\.html$ /cookies/ [R=301,L,NE]
+RewriteRule ^corporate\-video\-production\.html$ /services/corporate-video-production/ [R=301,L,NE]
+RewriteRule ^event\-video\-production\.html$ /services/event-video-production/ [R=301,L,NE]
+RewriteRule ^gold\-coast\.html$ /locations/gold-coast/ [R=301,L,NE]
+RewriteRule ^joy\-joy\-social\-media\-promotional\-video\.html$ /joy-joy-social-media-promotional-video/ [R=301,L,NE]
+RewriteRule ^level\-electrical\.html$ /level_electrical_sungrow_project_overview/ [R=301,L,NE]
+RewriteRule ^locations\.html$ /locations/ [R=301,L,NE]
+RewriteRule ^phibion\.html$ /phibion-main-client-success-story-lynas-rare-earths/ [R=301,L,NE]
+RewriteRule ^portfolio\.html$ /video-portfolio-eyetell/ [R=301,L,NE]
+RewriteRule ^privacy\-statement\.html$ /privacy-statement/ [R=301,L,NE]
+RewriteRule ^recruitment\-video\-certainty\-wealth\.html$ /recruitment-video-certainty-wealth/ [R=301,L,NE]
+RewriteRule ^recruitment\-video\-production\.html$ /services/recruitment-video-production/ [R=301,L,NE]
+RewriteRule ^redmond\-gary\-instruction\-video\.html$ /redmond-gary-instruction-video/ [R=301,L,NE]
+RewriteRule ^reviews\.html$ /reviews/ [R=301,L,NE]
+RewriteRule ^services\.html$ /services/ [R=301,L,NE]
+RewriteRule ^social\-media\-video\-production\.html$ /services/social-media-video-production/ [R=301,L,NE]
+RewriteRule ^terms\-and\-conditions\.html$ /terms-and-conditions/ [R=301,L,NE]
+RewriteRule ^testimonial\-video\-production\.html$ /services/testimonial-video-production/ [R=301,L,NE]
+RewriteRule ^training\-video\-production\.html$ /services/training-video-production/ [R=301,L,NE]
+RewriteRule ^vantagepoint\.html$ /vantagepoint-case-study-video/ [R=301,L,NE]
+RewriteRule ^video\-production\-costs\.html$ /video-production-costs/ [R=301,L,NE]
+</IfModule>

@@ -1,0 +1,14 @@
+GOOGLE-REVIEWSTAND: KOPPELING VOORBEREID, NIET ACTIEF
+De gedeelde google-reviews-*.js-module kan rating en totaal bijwerken vanuit een eerste-partij JSON-endpoint. data-reviews-endpoint staat bewust leeg. Er wordt nu geen Google API, abonnement of betaalde widget aangeroepen. De bestaande, gedateerde handmatige momentopname blijft zichtbaar.
+
+Na keuze van een geschikte Google Business-koppeling of reviewprovider:
+1. Bevestig het exacte Eyetell-profiel en de toepasselijke Google-/providerafspraken.
+2. Gebruik een server of provider voor authenticatie. Geen API-sleutel, OAuth-token of client secret in HTML, JavaScript of een openbaar GitHub-bestand.
+3. GitHub Pages en een Render Static Site hebben zelf geen server die geheime sleutels kan bewaren. Gebruik daarom een afzonderlijk serverendpoint of een geschikte widget. Kies dit voordat de koppeling wordt geactiveerd.
+4. Het endpoint wordt op hetzelfde domein aangeboden, bijvoorbeeld via een aparte backend/reverse proxy. Vul daarna het openbare relatieve endpointadres in data-reviews-endpoint in. Publiceer nooit een testbestand met verzonnen cijfers.
+5. Verwacht JSON met source="google", rating (getal 1 t/m 5), reviewCount (positief geheel getal) en checkedAt (ISO 8601 tijdstip van een werkelijk geslaagde broncontrole). De module accepteert geen gegevens ouder dan 24 uur en laat de gedateerde fallback staan bij netwerkfouten of ongeldige data. De backend moet zelf providerbeleid, toegestane opslag, authenticiteit, limieten en quota afdwingen.
+6. Rating, totaal, knoplabel, sterren, controledatum en Google-linktekst worden tegelijk aangepast. Bestaande korte reviewcitaten worden niet automatisch vervangen. Voor nieuwe citaten zijn correcte auteurvermelding, bronlinks en eventuele overige attributie nodig.
+7. Geen AggregateRating of zelfdienende reviewsterren aan LocalBusiness toevoegen.
+
+Google Places Details kan rating en userRatingCount leveren. Als die route wordt gekozen, zijn configuratie, toepasselijke voorwaarden en mogelijk gebruikskosten nodig. Dit bestand is geen geactiveerde Places-integratie.
+Bron: https://developers.google.com/maps/documentation/places/web-service/place-details

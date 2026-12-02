@@ -1,0 +1,20 @@
+# Preparation only. Do not import before the initial release is approved.
+services:
+  - type: web
+    name: eyetell-live
+    runtime: static
+    repo: https://github.com/RicoHendriks/Eyetell
+    branch: production
+    autoDeployTrigger: commit
+    buildCommand: python3 deployment/render/build.py production
+    staticPublishPath: ./dist
+    domains:
+      - eyetell.com.au
+    renderSubdomainPolicy: disabled
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
