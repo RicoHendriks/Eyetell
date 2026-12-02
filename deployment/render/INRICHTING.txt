@@ -33,4 +33,4 @@ Laat GitHub Pages bestaan totdat de Render-sandbox is ingericht en gecontroleerd
 
 ACTIVERINGSCONTROLE
 Controleer alle pagina's, echte 404-status, X-Robots-Tag op HTML én media, ontbrekende sitemaps op sandbox, interne routes en afbeeldingen op de werkelijk toegewezen URL.
-Controleer op live canonicals, sitemap, indexatiebeleid, redirects en afwezigheid van de sandboxheader. Juridische concepten blijven noindex tot afronding.
+Controleer op live canonicals, sitemap, indexatiebeleid, redirects en afwezigheid van de sandboxheader. De juridische pagina’s zijn op 2 december 2026 op basis van de aangeleverde overeenkomst afgerond. De productiebron staat op index,follow, de previews blijven noindex.

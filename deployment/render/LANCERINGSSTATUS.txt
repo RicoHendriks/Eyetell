@@ -1,0 +1,10 @@
+LANCERINGSSTATUS EYETELL
+Bijgewerkt 2 december 2026.
+
+AFGEROND: Overeenkomst Elsa ontvangen en verwerkt in de websitevoorwaarden.
+AFGEROND: Privacy- en cookiepagina bijgewerkt, onder meer gebruik beeldmateriaal, licenties, opslag en huidige websiteproviders.
+AFGEROND: Reviewdraft-meldingen verwijderd van alle drie juridische pagina's.
+AFGEROND: Juridische pagina's voorbereid voor indexatie op productie. Previews blijven noindex.
+
+Nog open: Render aansluiten, accounttoegang/rechten voor Elsa en Rico, productiebranch beschermen, Studio Ninja aanpassen na login, echte Google-reviewkoppeling activeren, Analytics en Search Console/Bing configureren, migratie en redirects toepassen, definitieve productie- en formuliercontrole, expliciet lanceringsakkoord.
+Het verwerken van de overeenkomst is afgerond. Dit is geen verklaring dat een onafhankelijke juridische toets is uitgevoerd.
