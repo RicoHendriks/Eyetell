@@ -1,0 +1,17 @@
+GOOGLE ANALYTICS 4
+Measurement ID: G-WL2RL6JBJ9
+Property ID door Rico aangeleverd: 448210022
+De koppeling tussen deze twee IDs is nog niet in het Google Analytics-account bevestigd.
+
+Alleen actief op HTTPS eyetell.com.au en www.eyetell.com.au met data-environment production.
+Previewdomeinen laden geen Google Analytics-tag.
+Basic consent: zonder toestemming geen tag of analyticsrequests.
+Productie vraagt nieuwe toestemming met eyetell_privacy_v2. Previews blijven v1 gebruiken.
+Intrekken blokkeert verdere meting en verwijdert bereikbare GA-cookies.
+Advertentieopslag en -personalisatie blijven uitgeschakeld.
+
+Events: page_view en contact_click met contact_method email, phone of whatsapp.
+Contact_click is geen afgeronde formulierconversie. Het Studio Ninja-iframe stuurt geen bevestigde leadconversie naar GA4.
+Geen formulierinhoud als event verstuurd. Paginaverwijzingen worden zonder query en fragment doorgegeven.
+
+Nog bij lancering: juiste property en stream controleren, consentinstellingen en bewaartermijn nakijken, één toegestane productiebezoek in Realtime/DebugView controleren en na intrekken afwezigheid van nieuwe requests bevestigen. Geen echte productie-events verstuurd vanuit de previews.

@@ -1,24 +1,30 @@
-STUDIO NINJA: WACHT OP INLOG VAN RICO
-Op verzoek gepauzeerd. Geen wijzigingen in het Studio Ninja-account of liveformulier aangebracht.
+STUDIO NINJA: FORMULIER BIJGEWERKT OP 3 DECEMBER 2026
+Het bestaande Website Contact Form is in Studio Ninja aangepast en opgeslagen.
+Studio Ninja bevestigde: Your contact form has been saved.
+De bestaande contactpagina op GitHub laadt de gewijzigde opties direct via hetzelfde iframe.
+Geen nieuwe formulier-ID of embedcode nodig.
 
-Te controleren en opslaan na inloggen:
-Budget (AUD), verplicht, met lege beginoptie:
+Budget (AUD), verplicht in de formulierbouwer, met lege beginoptie:
 Under $5,000
 $5,000 to under $10,000
 $10,000 to under $20,000
 $20,000 to under $30,000
 $30,000 and above
 
-Dienstnamen laten aansluiten op de site:
+Videokeuze:
 Company overview videos
-Testimonials & case studies
-Recruitment & culture videos
+Client testimonials & case studies
+Social media & advertising videos
+Recruitment & culture
 Training & instructional videos
 Event videos & promotion
-Social media videos
 A mix of video types
 Other / not sure yet
 
-Laat bestaande veldkoppelingen intact. Wijzig geen historische leads of andere formulieren.
-Controleer dat dit het formulier met id sn-form-bly9t is en dat de verzendinstellingen bij Eyetell horen.
-Productieformulier blijft buiten de sandbox. Eventuele latere sandboxproef alleen met een afzonderlijk testformulier en testontvanger.
+Bestaande veldkoppelingen en overige formulierinstellingen behouden.
+Geen historische leads of andere formulieren gewijzigd.
+Gepubliceerde embed en GitHub-contactpagina gecontroleerd, ook op 390px breedte.
+Keuzelijsten werken, verzendknop aanwezig, geen horizontale pagina-overloop.
+Op expliciet verzoek één testaanvraag verstuurd via de GitHub-contactpagina op 3 december 2026. Bevestigingsbericht getoond. Lead 7162194 ontvangen: Website Test 03 December 2026 (Website Contact Form). Referentie EYETELL-FORM-20261203. Projecttekst, budget $5,000 to under $10,000, Company overview videos, locatie en timing correct ontvangen. Bestaand testclientrecord hergebruikt door gelijk test-e-mailadres. Email Notifications en Contact Form-notificaties staan aan. Ontvangst in Elsa’s mailbox niet zelfstandig te controleren en nog door Elsa te bevestigen. Testlead behouden voor controle.
+
+Productieformulier blijft buiten de Render-sandbox. Een toekomstige sandboxproef gebruikt een afzonderlijk testformulier en testontvanger.

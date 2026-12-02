@@ -20,7 +20,7 @@ for name in ['.htaccess','_redirects']:
 if MODE=='sandbox':
  for p in OUT.glob('sitemap*.xml'):p.unlink()
  for p in OUT.rglob('*.html'):
-  s=p.read_text()
+  s=p.read_text().replace('data-environment="production"','data-environment="preview"')
   s=re.sub(r'<meta\b(?=[^>]*\bname="(?:robots|googlebot|bingbot)")[^>]*>','',s,flags=re.I)
   s=s.replace('</head>','<meta name="robots" content="noindex,nofollow,noarchive,nosnippet,noimageindex"></head>')
   s=re.sub(r'<script\b[^>]*type="application/ld\+json"[^>]*>.*?</script>','',s,flags=re.S|re.I)
