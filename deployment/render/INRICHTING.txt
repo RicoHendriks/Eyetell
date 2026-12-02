@@ -5,7 +5,7 @@ BRON EN BRANCHES
 site/ is de gezamenlijke HTML-bron met root-relatieve adressen.
 sandbox is de branch voor wijzigingen en automatische publicatie naar één vaste Render Static Site.
 production wordt pas aangemaakt en aangesloten zodra de eerste release expliciet is goedgekeurd.
-main blijft voorlopig de bestaande GitHub Pages-preview. De oude preview wordt niet bijgewerkt met deze nog niet goedgekeurde wijzigingen.
+main blijft voorlopig de bestaande GitHub Pages-preview. Op expliciet verzoek van Rico worden wijzigingen zowel op sandbox als op de GitHub Pages-preview bijgewerkt. Houd site/ als root-relatieve bron en public/ als /Eyetell/-preview synchroon. Alleen productiepublicatie vraagt afzonderlijke goedkeuring.
 
 RENDER SANDBOX
 Importeer render.yaml vanaf de sandbox-branch als Blueprint. De servicenaam is voorgesteld als eyetell-sandbox. Render bepaalt bij creatie de werkelijk beschikbare vaste onrender.com-link. Er is nog geen link gereserveerd.

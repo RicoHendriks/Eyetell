@@ -1,0 +1,9 @@
+/* Keep contact tools in the reading flow on small screens. Desktop controls retain their fixed positions. */
+.cp-mobile-contact-tools{display:contents}
+@media(max-width:780px){
+ .contact-page .cp-mobile-contact-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:stretch;margin-top:24px}
+ .contact-page .cp-mobile-contact-tools .google-review-tab,.contact-page .cp-mobile-contact-tools .whatsapp-contact{position:static!important;inset:auto!important;transform:none!important;writing-mode:horizontal-tb;display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;min-width:0;width:auto;height:auto;max-width:100%;margin:0;padding:12px 16px;border:1px solid var(--ink,#162c3c);border-radius:5px;font:inherit;font-size:12px;line-height:1.4;box-shadow:none;flex:1 1 140px}
+ .contact-page .cp-mobile-contact-tools .whatsapp-contact span{display:inline}
+ .contact-page .cp-mobile-contact-tools .whatsapp-contact svg{width:20px;height:20px;flex-shrink:0}
+ .contact-page .cp-mobile-contact-tools .google-review-tab[hidden]{display:none!important}
+}
