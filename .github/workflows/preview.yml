@@ -36,6 +36,11 @@ jobs:
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
+          name: eyetell-preview-${{ github.run_id }}-${{ github.run_attempt }}
+      - name: Allow uploaded artifact metadata to become available
+        run: sleep 20
       - name: Publish preview
         id: publish
         uses: actions/deploy-pages@v5
+        with:
+          artifact_name: eyetell-preview-${{ github.run_id }}-${{ github.run_attempt }}
