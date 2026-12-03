@@ -1,0 +1,36 @@
+EYETELL: VASTE SANDBOX EN GOEDGEKEURDE LIVEVERSIES
+Bijgewerkt 3 december 2026. Render-testwebsite actief. Productie en website-DNS nog niet omgezet. Search Console TXT-record toegevoegd zonder website- of e-mailroutering te wijzigen.
+
+BRON EN BRANCHES
+site/ is de gezamenlijke HTML-bron met root-relatieve adressen.
+sandbox is de branch voor wijzigingen en automatische publicatie naar één vaste Render Static Site.
+production wordt pas aangemaakt en aangesloten zodra de eerste release expliciet is goedgekeurd.
+main blijft voorlopig de bestaande GitHub Pages-preview. Op expliciet verzoek van Rico worden wijzigingen zowel op sandbox als op de GitHub Pages-preview bijgewerkt. Houd site/ als root-relatieve bron en public/ als /Eyetell/-preview synchroon. Alleen productiepublicatie vraagt afzonderlijke goedkeuring.
+
+RENDER SANDBOX
+Render-testwebsite actief op https://eyetell-sandbox.onrender.com vanuit EyetellStudio/Eyetell, branch sandbox. Elsa is eigenaar. Rico heeft schrijfrechten. Automatische publicatie na wijzigingen is gecontroleerd.
+Build: python3 deployment/render/build.py sandbox
+Publicatiemap: dist
+Alle paden krijgen X-Robots-Tag: noindex, nofollow, noarchive, nosnippet, noimageindex.
+Elke HTML-pagina krijgt daarnaast noindex. Sitemaps en JSON-LD worden uit de sandbox-uitvoer verwijderd. robots.txt laat zoekmachines de noindex lezen en vraagt genoemde AI-crawlers weg te blijven. Dit biedt geen toegangsbeveiliging of garantie tegen kopiëren.
+Het echte Studio Ninja-formulier, de resize-script en hosted-formulierlinks ontbreken in de sandbox-uitvoer. De contactpagina toont dat verzending uitstaat. De testwebsite verstuurt geen leads. Via de GitHub-preview is op verzoek wel één testlead verstuurd en in Studio Ninja gecontroleerd. Directe e-mail-, telefoon- en WhatsApp-links blijven gewone links die een gebruiker zelf kan openen.
+
+RENDER LIVE
+deployment/render/render-production.yaml.example is uitsluitend een voorbereide configuratie.
+Maak de eerste production-branch en live-service pas na expliciete goedkeuring van de geteste sandboxversie.
+Registreer de goedkeuring met naam, datum en volledige geteste sandboxcommit in deployment/render/release-approval.json. Zolang die ontbreekt, weigert de productiebuild.
+Gebruik op production de liveconfiguratie als render.yaml, niet de sandboxconfiguratie.
+De live-service publiceert uitsluitend vanaf production, met het domein eyetell.com.au. GoDaddy blijft de domeinbeheerder. DNS-waarden worden pas ingevuld aan de hand van de werkelijke Render-service. Bewaar bestaande e-mail/MX/TXT-records.
+De onrender.com-subdomain van live wordt uitgeschakeld zodra het eigen domein is bevestigd. De sandbox blijft op zijn eigen vaste onrender.com-link.
+De voorbereide routes staan in render-production.yaml.example. Render leest geen Apache .htaccess of Netlify _redirects. Gebruik de productie-Blueprint of voer de routes in bij de live-service. Bekijk redirect-validation.json en remaining-old-urls.csv voordat de oude site wordt vervangen. De regels zijn nog niet op een live-service geactiveerd.
+
+GOEDKEURING EN HERSTEL
+Test een sandboxcommit, vraag akkoord en promoveer exact die geteste bron naar production. Verander niet meteen na de test nog inhoud in dezelfde release.
+Leg na een geslaagde livepublicatie de productiecommit vast met een blijvende tag, bijvoorbeeld live-approved-2026-12-xx. Er is nu nog geen goedgekeurde Render-liveversie en daarom geen fictieve hersteltag.
+Herstel een kapotte sandbox vanuit die bevestigde livecommit met een nieuwe commit op sandbox. Neem de goedgekeurde site/ en buildcode over, maar behoud de sandbox-Blueprint, noindex en uitgeschakelde verzending. Gebruik geen force-push of reset van de productiebranch. Controleer noindex en formulierblokkade opnieuw na herstel.
+Stel branchbescherming voor production in voordat live automatisch publiceert. De praktische procedure blijft: wijzigingen op sandbox, testen, expliciet akkoord, promotie. Branchbescherming is in deze voorbereiding nog niet ingesteld.
+Laat GitHub Pages bestaan totdat de Render-sandbox is ingericht en gecontroleerd. Behoud de Pages-publicatie zolang Rico de afgesproken dubbele preview wenst.
+
+ACTIVERINGSCONTROLE
+Controleer alle pagina's, echte 404-status, X-Robots-Tag op HTML én media, ontbrekende sitemaps op sandbox, interne routes en afbeeldingen op de werkelijk toegewezen URL.
+Controleer op live canonicals, sitemap, indexatiebeleid, redirects en afwezigheid van de sandboxheader. De juridische pagina’s zijn op 2 december 2026 op basis van de aangeleverde overeenkomst afgerond. De productiebron staat op index,follow, de previews blijven noindex.

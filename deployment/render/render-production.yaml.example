@@ -1,0 +1,411 @@
+# Preparation only. Do not import before the initial release is approved.
+services:
+  - type: web
+    name: eyetell-live
+    runtime: static
+    repo: https://github.com/EyetellStudio/Eyetell
+    branch: production
+    autoDeployTrigger: commit
+    buildCommand: python3 deployment/render/build.py production
+    staticPublishPath: ./dist
+    domains:
+      - eyetell.com.au
+    renderSubdomainPolicy: disabled
+    headers:
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+    routes:
+      - type: redirect
+        source: "/about.html"
+        destination: "/about/"
+      - type: redirect
+        source: "/blue-economy-crc-corporate-overview-video.html"
+        destination: "/blue-economy-crc-corporate-overview-video/"
+      - type: redirect
+        source: "/bni-awards-night.html"
+        destination: "/bni-awards-night/"
+      - type: redirect
+        source: "/brisbane.html"
+        destination: "/locations/brisbane/"
+      - type: redirect
+        source: "/contact.html"
+        destination: "/contact/"
+      - type: redirect
+        source: "/cookies.html"
+        destination: "/cookies/"
+      - type: redirect
+        source: "/corporate-video-production.html"
+        destination: "/services/corporate-video-production/"
+      - type: redirect
+        source: "/event-video-production.html"
+        destination: "/services/event-video-production/"
+      - type: redirect
+        source: "/gold-coast.html"
+        destination: "/locations/gold-coast/"
+      - type: redirect
+        source: "/joy-joy-social-media-promotional-video.html"
+        destination: "/joy-joy-social-media-promotional-video/"
+      - type: redirect
+        source: "/level-electrical.html"
+        destination: "/level_electrical_sungrow_project_overview/"
+      - type: redirect
+        source: "/locations.html"
+        destination: "/locations/"
+      - type: redirect
+        source: "/phibion.html"
+        destination: "/phibion-main-client-success-story-lynas-rare-earths/"
+      - type: redirect
+        source: "/portfolio.html"
+        destination: "/video-portfolio-eyetell/"
+      - type: redirect
+        source: "/privacy-statement.html"
+        destination: "/privacy-statement/"
+      - type: redirect
+        source: "/recruitment-video-certainty-wealth.html"
+        destination: "/recruitment-video-certainty-wealth/"
+      - type: redirect
+        source: "/recruitment-video-production.html"
+        destination: "/services/recruitment-video-production/"
+      - type: redirect
+        source: "/redmond-gary-instruction-video.html"
+        destination: "/redmond-gary-instruction-video/"
+      - type: redirect
+        source: "/reviews.html"
+        destination: "/reviews/"
+      - type: redirect
+        source: "/services.html"
+        destination: "/services/"
+      - type: redirect
+        source: "/social-media-video-production.html"
+        destination: "/services/social-media-video-production/"
+      - type: redirect
+        source: "/terms-and-conditions.html"
+        destination: "/terms-and-conditions/"
+      - type: redirect
+        source: "/testimonial-video-production.html"
+        destination: "/services/testimonial-video-production/"
+      - type: redirect
+        source: "/training-video-production.html"
+        destination: "/services/training-video-production/"
+      - type: redirect
+        source: "/vantagepoint.html"
+        destination: "/vantagepoint-case-study-video/"
+      - type: redirect
+        source: "/video-production-costs.html"
+        destination: "/video-production-costs/"
+      - type: redirect
+        source: "/about-eyetell-video-production-gold-coast"
+        destination: "/about/"
+      - type: redirect
+        source: "/about-eyetell-video-production-gold-coast/"
+        destination: "/about/"
+      - type: redirect
+        source: "/case-study-video-packages"
+        destination: "/video-production-costs/"
+      - type: redirect
+        source: "/case-study-video-packages/"
+        destination: "/video-production-costs/"
+      - type: redirect
+        source: "/category/client-success-stories"
+        destination: "/video-portfolio-eyetell/#type-stories"
+      - type: redirect
+        source: "/category/client-success-stories/"
+        destination: "/video-portfolio-eyetell/#type-stories"
+      - type: redirect
+        source: "/category/company-overview-videos"
+        destination: "/video-portfolio-eyetell/#type-corporate"
+      - type: redirect
+        source: "/category/company-overview-videos/"
+        destination: "/video-portfolio-eyetell/#type-corporate"
+      - type: redirect
+        source: "/category/recruitment-video-marketing"
+        destination: "/video-portfolio-eyetell/#type-recruitment"
+      - type: redirect
+        source: "/category/recruitment-video-marketing/"
+        destination: "/video-portfolio-eyetell/#type-recruitment"
+      - type: redirect
+        source: "/category/social-media-videos"
+        destination: "/video-portfolio-eyetell/#type-social"
+      - type: redirect
+        source: "/category/social-media-videos/"
+        destination: "/video-portfolio-eyetell/#type-social"
+      - type: redirect
+        source: "/client-testimonial-video-production"
+        destination: "/services/testimonial-video-production/"
+      - type: redirect
+        source: "/client-testimonial-video-production/"
+        destination: "/services/testimonial-video-production/"
+      - type: redirect
+        source: "/our-video-marketing-services"
+        destination: "/services/"
+      - type: redirect
+        source: "/our-video-marketing-services/"
+        destination: "/services/"
+      - type: redirect
+        source: "/testimonial-sanjay-shah-founder-of-visionary-digital-studios"
+        destination: "/reviews/#sanjay-shah"
+      - type: redirect
+        source: "/testimonial-sanjay-shah-founder-of-visionary-digital-studios/"
+        destination: "/reviews/#sanjay-shah"
+      - type: redirect
+        source: "/video-case-studies"
+        destination: "/services/testimonial-video-production/"
+      - type: redirect
+        source: "/video-case-studies/"
+        destination: "/services/testimonial-video-production/"
+      - type: redirect
+        source: "/video-portfolio-eyetel"
+        destination: "/video-portfolio-eyetell/"
+      - type: redirect
+        source: "/video-portfolio-eyetel/"
+        destination: "/video-portfolio-eyetell/"
+      - type: redirect
+        source: "/video-testimonial-georgina-howard"
+        destination: "/reviews/#georgina-howard"
+      - type: redirect
+        source: "/video-testimonial-georgina-howard/"
+        destination: "/reviews/#georgina-howard"
+      - type: redirect
+        source: "/video-testimonial-marlie-van-doorn"
+        destination: "/reviews/#marlie-van-doorn"
+      - type: redirect
+        source: "/video-testimonial-marlie-van-doorn/"
+        destination: "/reviews/#marlie-van-doorn"
+      - type: redirect
+        source: "/privacy-policy"
+        destination: "/privacy-statement/"
+      - type: redirect
+        source: "/privacy-policy/"
+        destination: "/privacy-statement/"
+      - type: redirect
+        source: "/americold-partner-success-story"
+        destination: "/video-portfolio-eyetell/#project-americold-partner-success-story"
+      - type: redirect
+        source: "/americold-partner-success-story/"
+        destination: "/video-portfolio-eyetell/#project-americold-partner-success-story"
+      - type: redirect
+        source: "/auzi-insurance-social-media-content-video"
+        destination: "/video-portfolio-eyetell/#project-auzi-insurance-social-media-content-video"
+      - type: redirect
+        source: "/auzi-insurance-social-media-content-video/"
+        destination: "/video-portfolio-eyetell/#project-auzi-insurance-social-media-content-video"
+      - type: redirect
+        source: "/battshell-product-promotional-video"
+        destination: "/video-portfolio-eyetell/#project-battshell-product-promotional-video"
+      - type: redirect
+        source: "/battshell-product-promotional-video/"
+        destination: "/video-portfolio-eyetell/#project-battshell-product-promotional-video"
+      - type: redirect
+        source: "/bni-client-success-story"
+        destination: "/video-portfolio-eyetell/#project-bni-client-success-story"
+      - type: redirect
+        source: "/bni-client-success-story/"
+        destination: "/video-portfolio-eyetell/#project-bni-client-success-story"
+      - type: redirect
+        source: "/brycsys-real-serve-client-success-story"
+        destination: "/video-portfolio-eyetell/#project-brycsys-real-serve-client-success-story"
+      - type: redirect
+        source: "/brycsys-real-serve-client-success-story/"
+        destination: "/video-portfolio-eyetell/#project-brycsys-real-serve-client-success-story"
+      - type: redirect
+        source: "/burrana-company-overview-video"
+        destination: "/video-portfolio-eyetell/#project-burrana-company-overview-video"
+      - type: redirect
+        source: "/burrana-company-overview-video/"
+        destination: "/video-portfolio-eyetell/#project-burrana-company-overview-video"
+      - type: redirect
+        source: "/certainty-wealth-behind-the-scenes"
+        destination: "/video-portfolio-eyetell/#project-certainty-wealth-behind-the-scenes"
+      - type: redirect
+        source: "/certainty-wealth-behind-the-scenes/"
+        destination: "/video-portfolio-eyetell/#project-certainty-wealth-behind-the-scenes"
+      - type: redirect
+        source: "/certainty-wealth-meet-the-team"
+        destination: "/video-portfolio-eyetell/#project-certainty-wealth-meet-the-team"
+      - type: redirect
+        source: "/certainty-wealth-meet-the-team/"
+        destination: "/video-portfolio-eyetell/#project-certainty-wealth-meet-the-team"
+      - type: redirect
+        source: "/clean-like-a-pro-social-media-content"
+        destination: "/video-portfolio-eyetell/#project-clean-like-a-pro-social-media-content"
+      - type: redirect
+        source: "/clean-like-a-pro-social-media-content/"
+        destination: "/video-portfolio-eyetell/#project-clean-like-a-pro-social-media-content"
+      - type: redirect
+        source: "/cw-group-educational-video"
+        destination: "/video-portfolio-eyetell/#project-cw-group-educational-video"
+      - type: redirect
+        source: "/cw-group-educational-video/"
+        destination: "/video-portfolio-eyetell/#project-cw-group-educational-video"
+      - type: redirect
+        source: "/employee-testimonial-queensland-government"
+        destination: "/video-portfolio-eyetell/#project-employee-testimonial-queensland-government"
+      - type: redirect
+        source: "/employee-testimonial-queensland-government/"
+        destination: "/video-portfolio-eyetell/#project-employee-testimonial-queensland-government"
+      - type: redirect
+        source: "/freedom-forklifts-atpac-client-success-video"
+        destination: "/video-portfolio-eyetell/#project-freedom-forklifts-atpac-client-success-video"
+      - type: redirect
+        source: "/freedom-forklifts-atpac-client-success-video/"
+        destination: "/video-portfolio-eyetell/#project-freedom-forklifts-atpac-client-success-video"
+      - type: redirect
+        source: "/freedom-forklifts-company-profile-video"
+        destination: "/video-portfolio-eyetell/#project-freedom-forklifts-company-profile-video"
+      - type: redirect
+        source: "/freedom-forklifts-company-profile-video/"
+        destination: "/video-portfolio-eyetell/#project-freedom-forklifts-company-profile-video"
+      - type: redirect
+        source: "/hard-surface-cleaners-promotional-video"
+        destination: "/video-portfolio-eyetell/#project-hard-surface-cleaners-promotional-video"
+      - type: redirect
+        source: "/hard-surface-cleaners-promotional-video/"
+        destination: "/video-portfolio-eyetell/#project-hard-surface-cleaners-promotional-video"
+      - type: redirect
+        source: "/hr-hair-extensions-online-advertisment-video"
+        destination: "/video-portfolio-eyetell/#project-hr-hair-extensions-online-advertisment-video"
+      - type: redirect
+        source: "/hr-hair-extensions-online-advertisment-video/"
+        destination: "/video-portfolio-eyetell/#project-hr-hair-extensions-online-advertisment-video"
+      - type: redirect
+        source: "/joy-joy-company-profile-video"
+        destination: "/video-portfolio-eyetell/#project-joy-joy-company-profile-video"
+      - type: redirect
+        source: "/joy-joy-company-profile-video/"
+        destination: "/video-portfolio-eyetell/#project-joy-joy-company-profile-video"
+      - type: redirect
+        source: "/la-femme-client-success-story"
+        destination: "/video-portfolio-eyetell/#project-la-femme-client-success-story"
+      - type: redirect
+        source: "/la-femme-client-success-story/"
+        destination: "/video-portfolio-eyetell/#project-la-femme-client-success-story"
+      - type: redirect
+        source: "/la-femme-documentary-style-profile-video"
+        destination: "/video-portfolio-eyetell/#project-la-femme-documentary-style-profile-video"
+      - type: redirect
+        source: "/la-femme-documentary-style-profile-video/"
+        destination: "/video-portfolio-eyetell/#project-la-femme-documentary-style-profile-video"
+      - type: redirect
+        source: "/lisa-jones-personal-branding-video"
+        destination: "/video-portfolio-eyetell/#project-lisa-jones-personal-branding-video"
+      - type: redirect
+        source: "/lisa-jones-personal-branding-video/"
+        destination: "/video-portfolio-eyetell/#project-lisa-jones-personal-branding-video"
+      - type: redirect
+        source: "/markilux_project_overview"
+        destination: "/video-portfolio-eyetell/#project-markilux_project_overview"
+      - type: redirect
+        source: "/markilux_project_overview/"
+        destination: "/video-portfolio-eyetell/#project-markilux_project_overview"
+      - type: redirect
+        source: "/my_solas"
+        destination: "/video-portfolio-eyetell/#project-my_solas"
+      - type: redirect
+        source: "/my_solas/"
+        destination: "/video-portfolio-eyetell/#project-my_solas"
+      - type: redirect
+        source: "/myassista-client-success-story"
+        destination: "/video-portfolio-eyetell/#project-myassista-client-success-story"
+      - type: redirect
+        source: "/myassista-client-success-story/"
+        destination: "/video-portfolio-eyetell/#project-myassista-client-success-story"
+      - type: redirect
+        source: "/parsons-law-company-overview-video"
+        destination: "/video-portfolio-eyetell/#project-parsons-law-company-overview-video"
+      - type: redirect
+        source: "/parsons-law-company-overview-video/"
+        destination: "/video-portfolio-eyetell/#project-parsons-law-company-overview-video"
+      - type: redirect
+        source: "/recruitment-video-control-pest-management"
+        destination: "/video-portfolio-eyetell/#project-recruitment-video-control-pest-management"
+      - type: redirect
+        source: "/recruitment-video-control-pest-management/"
+        destination: "/video-portfolio-eyetell/#project-recruitment-video-control-pest-management"
+      - type: redirect
+        source: "/recruitment-video-my-therapy-space"
+        destination: "/video-portfolio-eyetell/#project-recruitment-video-my-therapy-space"
+      - type: redirect
+        source: "/recruitment-video-my-therapy-space/"
+        destination: "/video-portfolio-eyetell/#project-recruitment-video-my-therapy-space"
+      - type: redirect
+        source: "/recruitment-video-savant-private"
+        destination: "/video-portfolio-eyetell/#project-recruitment-video-savant-private"
+      - type: redirect
+        source: "/recruitment-video-savant-private/"
+        destination: "/video-portfolio-eyetell/#project-recruitment-video-savant-private"
+      - type: redirect
+        source: "/recruitment-video-she-com"
+        destination: "/video-portfolio-eyetell/#project-recruitment-video-she-com"
+      - type: redirect
+        source: "/recruitment-video-she-com/"
+        destination: "/video-portfolio-eyetell/#project-recruitment-video-she-com"
+      - type: redirect
+        source: "/relax-for-life-company-overview-video"
+        destination: "/video-portfolio-eyetell/#project-relax-for-life-company-overview-video"
+      - type: redirect
+        source: "/relax-for-life-company-overview-video/"
+        destination: "/video-portfolio-eyetell/#project-relax-for-life-company-overview-video"
+      - type: redirect
+        source: "/relax-for-life-social-media-advertisement"
+        destination: "/video-portfolio-eyetell/#project-relax-for-life-social-media-advertisement"
+      - type: redirect
+        source: "/relax-for-life-social-media-advertisement/"
+        destination: "/video-portfolio-eyetell/#project-relax-for-life-social-media-advertisement"
+      - type: redirect
+        source: "/relax-for-life-social-media-content-ads"
+        destination: "/video-portfolio-eyetell/#project-relax-for-life-social-media-content-ads"
+      - type: redirect
+        source: "/relax-for-life-social-media-content-ads/"
+        destination: "/video-portfolio-eyetell/#project-relax-for-life-social-media-content-ads"
+      - type: redirect
+        source: "/safiery-youtube-shorts-video"
+        destination: "/video-portfolio-eyetell/#project-safiery-youtube-shorts-video"
+      - type: redirect
+        source: "/safiery-youtube-shorts-video/"
+        destination: "/video-portfolio-eyetell/#project-safiery-youtube-shorts-video"
+      - type: redirect
+        source: "/she-com-event-promotional-video"
+        destination: "/video-portfolio-eyetell/#project-she-com-event-promotional-video"
+      - type: redirect
+        source: "/she-com-event-promotional-video/"
+        destination: "/video-portfolio-eyetell/#project-she-com-event-promotional-video"
+      - type: redirect
+        source: "/she-com-start-up-program"
+        destination: "/video-portfolio-eyetell/#project-she-com-start-up-program"
+      - type: redirect
+        source: "/she-com-start-up-program/"
+        destination: "/video-portfolio-eyetell/#project-she-com-start-up-program"
+      - type: redirect
+        source: "/the-thirty-two-client-success-story-video"
+        destination: "/video-portfolio-eyetell/#project-the-thirty-two-client-success-story-video"
+      - type: redirect
+        source: "/the-thirty-two-client-success-story-video/"
+        destination: "/video-portfolio-eyetell/#project-the-thirty-two-client-success-story-video"
+      - type: redirect
+        source: "/transformations-charity-overview-video"
+        destination: "/video-portfolio-eyetell/#project-transformations-charity-overview-video"
+      - type: redirect
+        source: "/transformations-charity-overview-video/"
+        destination: "/video-portfolio-eyetell/#project-transformations-charity-overview-video"
+      - type: redirect
+        source: "/unlckd-instagram-sponsored-reel-2"
+        destination: "/video-portfolio-eyetell/#project-unlckd-instagram-sponsored-reel-2"
+      - type: redirect
+        source: "/unlckd-instagram-sponsored-reel-2/"
+        destination: "/video-portfolio-eyetell/#project-unlckd-instagram-sponsored-reel-2"
+      - type: redirect
+        source: "/unlckd-instagram-sponsored-reel"
+        destination: "/video-portfolio-eyetell/#project-unlckd-instagram-sponsored-reel"
+      - type: redirect
+        source: "/unlckd-instagram-sponsored-reel/"
+        destination: "/video-portfolio-eyetell/#project-unlckd-instagram-sponsored-reel"
+      - type: redirect
+        source: "/wallys-master-blaster-company-overview-video"
+        destination: "/video-portfolio-eyetell/#project-wallys-master-blaster-company-overview-video"
+      - type: redirect
+        source: "/wallys-master-blaster-company-overview-video/"
+        destination: "/video-portfolio-eyetell/#project-wallys-master-blaster-company-overview-video"
