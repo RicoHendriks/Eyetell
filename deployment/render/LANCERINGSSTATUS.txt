@@ -20,7 +20,7 @@ VOORBEREID
 NOG TE DOEN VOOR LIVEGANG
 - Ontvangst van testmelding in Elsa's eigen mailbox bevestigen.
 - Resterende oudere artikelen en archieven beoordelen voor behoud, passende samenvoeging of bewuste verwijdering. De 38 overige portfoliofilms zijn aanwezig als afspeelbare portfolio-items en hebben passende ankerredirects voorbereid.
-- Search Console-DNS-record behouden tijdens de verhuizing. Bestaande property en zoekhistorie blijven in gebruik. Bing-toegang/verificatie nog afronden.
+- Search Console-DNS-record behouden tijdens de verhuizing. Bestaande property en zoekhistorie blijven in gebruik. Bing Webmaster Tools is op expliciet verzoek van Rico overgeslagen en is geen lanceringsvoorwaarde.
 - Productiebranch en passende toegangsbeveiliging instellen bij de goedgekeurde release.
 - Expliciet akkoord op geteste versie vastleggen, daarna productie-service aanmaken en redirects instellen.
 - Huidige WordPress-site en media back-uppen. DNS pas omschakelen in de afgesproken lanceringsstap. E-mailrecords behouden.
@@ -37,3 +37,13 @@ BEOORDELING OUDE INHOUD, 3 DECEMBER 2026
 Rico kiest: 14 overige artikelen eerst alleen bewaren en later uitwerken. De originele teksten en URL's zijn met controlecodes opgeslagen in deployment/migration/legacy-content, buiten de website-uitvoer. Deze bronbackup is geen publicatie en houdt oude URL's na de hostingomzetting niet vanzelf bereikbaar.
 Vijf auteurs-/categoriearchieven vragen nog een definitieve beslissing. Voor de 14 artikelen moet vóór de domeinomzetting alsnog een publieke behouds- of verwijderingskeuze worden uitgevoerd. De huidige site is niet gewijzigd.
 Details: legacy-url-assessment.csv en legacy-url-assessment.json.
+
+TECHNISCHE CONTROLE, 3 DECEMBER 2026
+- Alle 36 openbare inhoudspagina's in de livebron staan indexatie toe. Productie-robots.txt laat crawlen toe en verwijst naar de productiesitemap.
+- Acht blogs en het blogoverzicht hebben nu absolute canonicals op https://eyetell.com.au. Metadata, social images, lokale bestanden en interne verwijzingen gecontroleerd.
+- 44 HTTP-controles op de Render-testwebsite geslaagd: pagina's, geselecteerde kritieke bestanden, noindex op bereikbare resources, echte 404's en afwezigheid van productieformulier en gestructureerde gegevens in de testuitvoer.
+- Rich-resultbroncontrole: LocalBusiness, breadcrumbs, artikelen en acht VideoObject-markeringen. JSON syntactisch geldig en gecontroleerde verplichte velden aanwezig. Dit is geen officiële Google Rich Results Test of garantie op vertoning. Die URL-test volgt op de daadwerkelijke productieversie. Geen zelfdienende reviewsterren, Product/Merchant-markering of verouderde sitelinks search box toegevoegd.
+- Mobiel 390x844: menu standaard gesloten, opent en sluit. Contactreviews staan statisch tussen de contactgegevens. Geen horizontale overflow in deze controle.
+- Mobiele header sluit met de navigatie aan op de viewport. Mobiele en 1920px desktopvideo spelen gemute en in een loop. BTS-clip in beeld speelt af. Geen wijziging in videokwaliteit aangebracht. Beide hero-bestanden hebben fast-start-metadata vooraan.
+- Analytics-toestemmingstests geslaagd, inclusief afwijzen, intrekken en blokkering op previews.
+- Geen Lighthouse/PageSpeed-score of Google rich-results-validatieresultaat geclaimd. Werkelijke prestaties blijven afhankelijk van apparaat, verbinding en uiteindelijke hosting.
