@@ -1,0 +1,146 @@
+{
+  "checked_at": "2026-12-03",
+  "production_domain": "https://eyetell.com.au/",
+  "normal_route_checks": {
+    "pages_passed": 36,
+    "redirects_passed": 82,
+    "https_valid": true,
+    "indexable": true,
+    "sitemap_files_http_200": true
+  },
+  "browser_checks": {
+    "new_homepage_verified": true,
+    "header_video_ready_state": 4,
+    "header_video_playing": true,
+    "analytics_before_consent": false,
+    "analytics_tag_after_consent": "G-WL2RL6JBJ9",
+    "live_contact_form_loaded": true,
+    "required_budget_and_service_options_confirmed": true,
+    "mobile_width": 390,
+    "horizontal_overflow": false,
+    "mobile_menu_closed": true,
+    "mobile_review_button_position": "static",
+    "mobile_submit_button_within_frame": true,
+    "new_test_enquiry_sent": false
+  },
+  "google_live_url_test": {
+    "url": "https://eyetell.com.au/",
+    "status": "URL is beschikbaar voor Google. Pagina kan worden geindexeerd."
+  },
+  "sitemap": {
+    "submitted_url": "https://eyetell.com.au/sitemap.xml",
+    "search_console_status": "Succesvol",
+    "index_processed": true,
+    "children": [
+      {
+        "url": "https://eyetell.com.au/sitemap-pages.xml",
+        "status": "Succesvol",
+        "url_entries": 36
+      },
+      {
+        "url": "https://eyetell.com.au/sitemap-images.xml",
+        "status": "Succesvol",
+        "url_entries": 36
+      },
+      {
+        "url": "https://eyetell.com.au/sitemap-videos.xml",
+        "status": "Succesvol",
+        "url_entries": 8,
+        "videos": 8
+      }
+    ],
+    "unique_site_pages": 36,
+    "initial_temporary_status": "Kan niet ophalen immediately after submission, subsequently processed successfully.",
+    "old_wordpress_submission": "Historical /sitemap_index.xml entry retained. No report/history deleted."
+  },
+  "indexing_requests": [
+    {
+      "url": "https://eyetell.com.au/",
+      "result": "Indexering aangevraagd, added to priority crawl queue"
+    },
+    {
+      "url": "https://eyetell.com.au/services/corporate-video-production/",
+      "result": "Indexering aangevraagd, added to priority crawl queue"
+    },
+    {
+      "url": "https://eyetell.com.au/services/testimonial-video-production/",
+      "result": "Indexering aangevraagd, added to priority crawl queue"
+    },
+    {
+      "url": "https://eyetell.com.au/locations/gold-coast/",
+      "result": "Indexering aangevraagd, added to priority crawl queue"
+    },
+    {
+      "url": "https://eyetell.com.au/locations/brisbane/",
+      "result": "Indexering aangevraagd, added to priority crawl queue"
+    },
+    {
+      "url": "https://eyetell.com.au/video-portfolio-eyetell/",
+      "result": "Indexering aangevraagd, added to priority crawl queue"
+    },
+    {
+      "url": "https://eyetell.com.au/services/",
+      "result": "Indexering aangevraagd, added to priority crawl queue"
+    },
+    {
+      "url": "https://eyetell.com.au/services/social-media-video-production/",
+      "result": "Indexering aangevraagd, added to priority crawl queue"
+    },
+    {
+      "url": "https://eyetell.com.au/services/recruitment-video-production/",
+      "result": "Indexering aangevraagd, added to priority crawl queue"
+    },
+    {
+      "url": "https://eyetell.com.au/services/training-video-production/",
+      "result": "Indexering aangevraagd, added to priority crawl queue"
+    },
+    {
+      "url": "https://eyetell.com.au/services/event-video-production/",
+      "result": "Indexering aangevraagd, added to priority crawl queue"
+    },
+    {
+      "url": "https://eyetell.com.au/contact/",
+      "result": "Indexering aangevraagd, added to priority crawl queue"
+    }
+  ],
+  "rich_results_tests": [
+    {
+      "url": "https://eyetell.com.au/phibion-main-client-success-story-lynas-rare-earths/",
+      "test_result": "https://search.google.com/test/rich-results/result?id=k63mVhd-t-ylyxu3hfS3rA",
+      "valid_items": 4,
+      "types": [
+        "BreadcrumbList",
+        "LocalBusiness",
+        "Organization",
+        "VideoObject"
+      ],
+      "noncritical_warnings": [
+        "Optional LocalBusiness priceRange missing",
+        "Video uploadDate timezone missing"
+      ]
+    },
+    {
+      "url": "https://eyetell.com.au/what-should-a-company-profile-video-include/",
+      "test_result": "https://search.google.com/test/rich-results/result?id=sugiS2qJ9gQy8-olWiP0aw",
+      "valid_items": 4,
+      "types": [
+        "Article",
+        "BreadcrumbList",
+        "LocalBusiness",
+        "Organization"
+      ],
+      "noncritical_warnings": [
+        "Optional LocalBusiness priceRange missing",
+        "Article datePublished/dateModified datetime and timezone recommendations. Original known dates retained without inventing timestamps."
+      ]
+    }
+  ],
+  "limitations": [
+    "Accepted recrawl requests do not guarantee immediate indexing or rankings.",
+    "Rich Results Test eligibility does not guarantee display.",
+    "Elsa email receipt and GA4 Realtime arrival not independently confirmed.",
+    "No Lighthouse or PageSpeed score measured in this check.",
+    "No new production code deployed during this check."
+  ],
+  "preview_policy": "Render sandbox and GitHub preview remain noindex."
+}
