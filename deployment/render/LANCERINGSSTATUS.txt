@@ -8,7 +8,7 @@ AFGEROND
 - Overeenkomst verwerkt. Juridische pagina's van conceptstatus afgehaald.
 - Studio Ninja-dienstnamen en budgetkeuzes aangepast. Testlead 7162194 correct ontvangen. Meldingen staan aan.
 - GA4-property 448210022 en meet-ID G-WL2RL6JBJ9 in Elsa's account bevestigd. Toestemmingsgestuurde integratie voorbereid.
-- Search Console: Elsa eigenaar, Rico volledige toegang. Bestaande HTML-verificatie actief. Extra DNS-bewijs geplaatst, nog opnieuw verifiëren.
+- Search Console: Elsa eigenaar, Rico volledige toegang. Bestaande HTML-verificatie actief. Aanvullende DNS-verificatie geslaagd op 3 december 2026, door Google bevestigd.
 - Reviewbalk handmatig bijgewerkt: 5.0 uit 44, gecontroleerd 3 december 2026. Drie nieuwste citaten met bronvermelding. Mobiele bediening gecontroleerd.
 
 VOORBEREID
@@ -20,7 +20,7 @@ VOORBEREID
 NOG TE DOEN VOOR LIVEGANG
 - Ontvangst van testmelding in Elsa's eigen mailbox bevestigen.
 - Resterende oudere artikelen en archieven beoordelen voor behoud, passende samenvoeging of bewuste verwijdering. De 38 overige portfoliofilms zijn aanwezig als afspeelbare portfolio-items en hebben passende ankerredirects voorbereid.
-- Extra Search Console-DNS-verificatie opnieuw controleren. Bestaand verificatiebestand behouden totdat DNS-verificatie bevestigd is. Bing-toegang/verificatie afronden.
+- Search Console-DNS-record behouden tijdens de verhuizing. Bestaande property en zoekhistorie blijven in gebruik. Bing-toegang/verificatie nog afronden.
 - Productiebranch en passende toegangsbeveiliging instellen bij de goedgekeurde release.
 - Expliciet akkoord op geteste versie vastleggen, daarna productie-service aanmaken en redirects instellen.
 - Huidige WordPress-site en media back-uppen. DNS pas omschakelen in de afgesproken lanceringsstap. E-mailrecords behouden.
