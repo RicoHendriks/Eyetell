@@ -409,3 +409,27 @@ services:
       - type: redirect
         source: "/wallys-master-blaster-company-overview-video/"
         destination: "/video-portfolio-eyetell/#project-wallys-master-blaster-company-overview-video"
+      - type: redirect
+        source: "/category/blog"
+        destination: "/blog/"
+      - type: redirect
+        source: "/category/blog/"
+        destination: "/blog/"
+      - type: redirect
+        source: "/industrial-case-study-videos"
+        destination: "/services/testimonial-video-production/"
+      - type: redirect
+        source: "/industrial-case-study-videos/"
+        destination: "/services/testimonial-video-production/"
+      - type: redirect
+        source: "/your-company-overview-video-essential-tips-and-strategies"
+        destination: "/what-should-a-company-profile-video-include/"
+      - type: redirect
+        source: "/your-company-overview-video-essential-tips-and-strategies/"
+        destination: "/what-should-a-company-profile-video-include/"
+      - type: redirect
+        source: "/how-to-prepare-for-a-professional-video-shoot"
+        destination: "/tips-and-tricks-for-perfecting-your-on-camera-presence/"
+      - type: redirect
+        source: "/how-to-prepare-for-a-professional-video-shoot/"
+        destination: "/tips-and-tricks-for-perfecting-your-on-camera-presence/"

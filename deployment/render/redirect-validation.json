@@ -1,11 +1,11 @@
 {
   "checked_at": "2026-12-03",
-  "logical_redirects": 78,
-  "render_rules": 130,
+  "logical_redirects": 82,
+  "render_rules": 138,
   "destinations_and_fragments_valid": true,
   "chains": 0,
   "loops": 0,
-  "pending_old_urls": 23,
+  "pending_old_urls": 19,
   "activated": false,
   "excluded_existing_resource": "/index.html",
   "routes": [
@@ -398,6 +398,26 @@
       "source": "/wallys-master-blaster-company-overview-video/",
       "destination": "/video-portfolio-eyetell/#project-wallys-master-blaster-company-overview-video",
       "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/category/blog/",
+      "destination": "/blog/",
+      "reason": "Zelfde blogarchief, met de acht afgesproken gidsen."
+    },
+    {
+      "source": "/industrial-case-study-videos/",
+      "destination": "/services/testimonial-video-production/",
+      "reason": "Zelfde commerciële behoefte: klantcases voor technische bedrijven. Nieuwe pagina en Phibion/Level-projecten bevatten passend bewijs. Oude levertermijn en drie structurele revisies niet overnemen, omdat de huidige overeenkomst leidend is."
+    },
+    {
+      "source": "/your-company-overview-video-essential-tips-and-strategies/",
+      "destination": "/what-should-a-company-profile-video-include/",
+      "reason": "De nieuwe gids behandelt doelgroep, kernboodschap, interviews, beeldkeuze en vervolgstap."
+    },
+    {
+      "source": "/how-to-prepare-for-a-professional-video-shoot/",
+      "destination": "/tips-and-tricks-for-perfecting-your-on-camera-presence/",
+      "reason": "De nieuwe voorbereidingsgids behandelt doelen, interviews, kleding, locatie, toegang, rust en dagplanning. De bestaande gids vervangt de algemene voorbereidingstips."
     }
   ],
   "remaining_old_urls": [
@@ -410,11 +430,6 @@
       "oud_pad": "/author/supportwavedigitaldesign-com/",
       "paginatype": "Auteursarchief",
       "titel": "author/supportwavedigitaldesign-com"
-    },
-    {
-      "oud_pad": "/category/blog/",
-      "paginatype": "Categoriearchief",
-      "titel": "category/blog"
     },
     {
       "oud_pad": "/category/educational-videos/",
@@ -445,16 +460,6 @@
       "oud_pad": "/how-corporate-recruitment-videos-can-attract-top-talent/",
       "paginatype": "Artikel",
       "titel": "How Corporate Recruitment Videos Can Attract Top Talent"
-    },
-    {
-      "oud_pad": "/how-to-prepare-for-a-professional-video-shoot/",
-      "paginatype": "Artikel",
-      "titel": "How to Prepare for a Professional Video Shoot"
-    },
-    {
-      "oud_pad": "/industrial-case-study-videos/",
-      "paginatype": "Pagina",
-      "titel": "Case Study Videos for Industrial, Construction & Technical Businesses – Eyetell"
     },
     {
       "oud_pad": "/micro-series-are-like-mini-netflix-shows/",
@@ -510,11 +515,6 @@
       "oud_pad": "/why-your-business-needs-corporate-video-production-in-brisbane%ef%bf%bc/",
       "paginatype": "Artikel",
       "titel": "Why Your Business Needs Corporate Video Production in Brisbane￼"
-    },
-    {
-      "oud_pad": "/your-company-overview-video-essential-tips-and-strategies/",
-      "paginatype": "Artikel",
-      "titel": "Your Company Overview Video: Essential Tips and Strategies"
     }
   ]
 }

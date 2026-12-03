@@ -1,0 +1,220 @@
+{
+  "reviewed_at": "2026-12-03",
+  "original_inventory_date": "2026-11-28",
+  "counts": {
+    "reviewed": 23,
+    "redirects_prepared": 4,
+    "articles_backed_up_not_published": 14,
+    "archives_pending": 5
+  },
+  "traffic_or_backlinks_assessed": false,
+  "decisions": [
+    {
+      "old_path": "/author/eyetell-vid-274/",
+      "type": "Auteursarchief",
+      "title": "author/eyetell-vid-274",
+      "action": "ARCHIEF_BEOORDELEN_VOOR_LIVEGANG",
+      "destination": "",
+      "assessment": "Systeem-/auteursarchief. Geen bewijs voor waarde, verkeer of backlinks beschikbaar. Niet naar About of Home verwijzen. Voor livegang bepalen of behoud nodig is of bewuste 404/410 passend is.",
+      "backup_sha256": ""
+    },
+    {
+      "old_path": "/author/supportwavedigitaldesign-com/",
+      "type": "Auteursarchief",
+      "title": "author/supportwavedigitaldesign-com",
+      "action": "ARCHIEF_BEOORDELEN_VOOR_LIVEGANG",
+      "destination": "",
+      "assessment": "Systeem-/auteursarchief. Geen bewijs voor waarde, verkeer of backlinks beschikbaar. Niet naar About of Home verwijzen. Voor livegang bepalen of behoud nodig is of bewuste 404/410 passend is.",
+      "backup_sha256": ""
+    },
+    {
+      "old_path": "/category/blog/",
+      "type": "Categoriearchief",
+      "title": "category/blog",
+      "action": "REDIRECT_VOORBEREID",
+      "destination": "/blog/",
+      "assessment": "Zelfde blogarchief, met de acht afgesproken gidsen.",
+      "backup_sha256": ""
+    },
+    {
+      "old_path": "/category/educational-videos/",
+      "type": "Categoriearchief",
+      "title": "category/educational-videos",
+      "action": "ARCHIEF_BEOORDELEN_VOOR_LIVEGANG",
+      "destination": "",
+      "assessment": "Waarschijnlijke vervanging: portfolio met trainingsfilter. Eerst volledige oude categorietoewijzing controleren. Niet naar de instructiedienst verwijzen als ook andere filmtypen in de categorie staan.",
+      "backup_sha256": ""
+    },
+    {
+      "old_path": "/category/promotional-videos/",
+      "type": "Categoriearchief",
+      "title": "category/promotional-videos",
+      "action": "ARCHIEF_BEOORDELEN_VOOR_LIVEGANG",
+      "destination": "",
+      "assessment": "Brede promotiecategorie. Eerst controleren welke films en zoekintentie erbij horen voordat één portfoliobestemming wordt gekozen.",
+      "backup_sha256": ""
+    },
+    {
+      "old_path": "/category/uncategorised/",
+      "type": "Categoriearchief",
+      "title": "category/uncategorised",
+      "action": "ARCHIEF_BEOORDELEN_VOOR_LIVEGANG",
+      "destination": "",
+      "assessment": "Restcategorie zonder duidelijke redactionele functie. Eerst oude categorie-inhoud en eventueel zoekverkeer controleren. Niet blind naar Home sturen.",
+      "backup_sha256": ""
+    },
+    {
+      "old_path": "/dont-overlook-event-videography-here-is-why%ef%bf%bc/",
+      "type": "Artikel",
+      "title": "Don’t Overlook Event Videography: Here is Why!￼",
+      "action": "BRON_BEWAARD_LATER_UITWERKEN",
+      "destination": "",
+      "assessment": "Uniek informatieartikel over eventvideo. Behouden voor latere actualisatie. Geen meetbare impact claimen zonder bewijs.",
+      "backup_sha256": "4a2219aa12087f1ea542f15c174e2b4f31af4217b11f2b05844a2663ce09e1dd"
+    },
+    {
+      "old_path": "/here-is-why-video-marketing-is-so-powerful%ef%bf%bc/",
+      "type": "Artikel",
+      "title": "Here is Why Video Marketing is So Powerful!￼",
+      "action": "BRON_BEWAARD_LATER_UITWERKEN",
+      "destination": "",
+      "assessment": "Brede marketinggids. Later beoordelen samen met unlocking-the-potential. SEO-, engagement- en 80%-conversieclaims controleren of verwijderen.",
+      "backup_sha256": "ecd0851b9e401f418f934c7afbadf7ee5d9248bc7ebf50337cb7200d9b9c97dc"
+    },
+    {
+      "old_path": "/how-corporate-recruitment-videos-can-attract-top-talent/",
+      "type": "Artikel",
+      "title": "How Corporate Recruitment Videos Can Attract Top Talent",
+      "action": "BRON_BEWAARD_LATER_UITWERKEN",
+      "destination": "",
+      "assessment": "Informatieve wervingsgids, niet hetzelfde als de dienstenpagina. Onbenoemde klantresultaten over betere kandidaten en hogere sollicitaties niet zonder bewijs herpubliceren.",
+      "backup_sha256": "2fe469f2ed6dbe2dc7b72f0b11b2a9353ab67216e07340f7b281e1c9cfb0406f"
+    },
+    {
+      "old_path": "/how-to-prepare-for-a-professional-video-shoot/",
+      "type": "Artikel",
+      "title": "How to Prepare for a Professional Video Shoot",
+      "action": "REDIRECT_VOORBEREID",
+      "destination": "/tips-and-tricks-for-perfecting-your-on-camera-presence/",
+      "assessment": "De nieuwe voorbereidingsgids behandelt doelen, interviews, kleding, locatie, toegang, rust en dagplanning. De bestaande gids vervangt de algemene voorbereidingstips.",
+      "backup_sha256": ""
+    },
+    {
+      "old_path": "/industrial-case-study-videos/",
+      "type": "Pagina",
+      "title": "Case Study Videos for Industrial, Construction & Technical Businesses – Eyetell",
+      "action": "REDIRECT_VOORBEREID",
+      "destination": "/services/testimonial-video-production/",
+      "assessment": "Zelfde commerciële behoefte: klantcases voor technische bedrijven. Nieuwe pagina en Phibion/Level-projecten bevatten passend bewijs. Oude levertermijn en drie structurele revisies niet overnemen, omdat de huidige overeenkomst leidend is.",
+      "backup_sha256": ""
+    },
+    {
+      "old_path": "/micro-series-are-like-mini-netflix-shows/",
+      "type": "Artikel",
+      "title": "Micro-series are like mini Netflix shows",
+      "action": "BRON_BEWAARD_LATER_UITWERKEN",
+      "destination": "",
+      "assessment": "Afzonderlijk onderwerp over episodische content. Later herschrijven als praktische planning voor een videoserie, zonder universele duur- of prestatiebeloftes.",
+      "backup_sha256": "7a2ea5860143889aa5876e88cf37d5109e746b24ecc92edc646515fd8ab2f81d"
+    },
+    {
+      "old_path": "/the-essential-video-checklist-what-every-business-needs/",
+      "type": "Artikel",
+      "title": "The Essential Video Checklist: What Every Business Needs",
+      "action": "BRON_BEWAARD_LATER_UITWERKEN",
+      "destination": "",
+      "assessment": "Informatieve keuzehulp behouden. Later afstemmen op de zes actuele diensten. Niet elk bedrijf heeft alle genoemde videos nodig.",
+      "backup_sha256": "2370dc43245b05e93ca8a211d79bb46741d83d5fd72123260d7f626882adef13"
+    },
+    {
+      "old_path": "/the-impact-of-video-marketing-for-businesses-in-gold-coast-brisbane/",
+      "type": "Artikel",
+      "title": "The Impact of Video Marketing for Your Gold Coast and Brisbane Businesses",
+      "action": "BRON_BEWAARD_LATER_UITWERKEN",
+      "destination": "",
+      "assessment": "Bron bevat dubbele alinea’s en ongefundeerde 80%- en 300%-claims. Later grondig herschrijven, met natuurlijke lokale context en zonder verzonnen lokale cases.",
+      "backup_sha256": "2f270c0dcf266560c24f7d5e8fda81bacdd68565678ea7fe0baeb67a5bf14649"
+    },
+    {
+      "old_path": "/the-power-of-short-video-ads/",
+      "type": "Artikel",
+      "title": "The Power of Short Video Ads: Trends & Why Quality Matters",
+      "action": "BRON_BEWAARD_LATER_UITWERKEN",
+      "destination": "",
+      "assessment": "Eigen insteek over korte advertenties en organische uitstraling. UNLCKD-resultaten eerst onderbouwen. Onderscheid productie van campagnebeheer.",
+      "backup_sha256": "0fdc53727bcb4654888cfa196e99ab42535c282c572a7823d8ff73c885d0c85a"
+    },
+    {
+      "old_path": "/the-seo-impact-of-client-success-story-videos/",
+      "type": "Artikel",
+      "title": "The SEO Impact of Client Success Story Videos",
+      "action": "BRON_BEWAARD_LATER_UITWERKEN",
+      "destination": "",
+      "assessment": "Technisch SEO-onderwerp niet volledig gedekt door de nieuwe salesgids. Later corrigeren: geen rankingbelofte door dwell time of video op zichzelf.",
+      "backup_sha256": "07d60cfe8856905b6e10efbf4440dab065a73964bdae7b1a9cc5f72b139e38ac"
+    },
+    {
+      "old_path": "/unlocking-the-potential-of-video-marketing/",
+      "type": "Artikel",
+      "title": "Unlocking The Potential Of Video Marketing",
+      "action": "BRON_BEWAARD_LATER_UITWERKEN",
+      "destination": "",
+      "assessment": "Gids over leads en conversie behouden als bron. Later eventueel met andere algemene marketinggids samenvoegen nadat één volwaardige bestemming is gemaakt.",
+      "backup_sha256": "c22bc8a44966e3ecbc41b80c2a46ee1a0a687fba4683e04780a6ad3e582c1ea7"
+    },
+    {
+      "old_path": "/video-marketing-in-social-media-ads-why-its-a-must/",
+      "type": "Artikel",
+      "title": "Video Marketing in Social Media Ads: Why It’s a Must in 2026",
+      "action": "BRON_BEWAARD_LATER_UITWERKEN",
+      "destination": "",
+      "assessment": "Informatieve distributie- en advertentiegids behouden. Bron wisselt tussen 2024 en 2026. Platformspecificaties en algemene algoritmeclaims opnieuw toetsen.",
+      "backup_sha256": "c17ce807724c3051de1f626f4a94df9769754bc07922fda25894bf87f21c3dc8"
+    },
+    {
+      "old_path": "/video-marketing-trends-in-2026-eyetell/",
+      "type": "Artikel",
+      "title": "Anticipating Video Marketing Trends in 2026",
+      "action": "BRON_BEWAARD_LATER_UITWERKEN",
+      "destination": "",
+      "assessment": "Tijdgebonden trendsartikel behouden als bron. Jaar niet automatisch wijzigen naar 2027. AR-, personalisatie- en prestatietrends vereisen actuele primaire bronnen.",
+      "backup_sha256": "c049dbb655b5563c97944247d7aa98d528393ad675f52f8804e353b80f335efd"
+    },
+    {
+      "old_path": "/what-is-branded-content-video-production-fyi-you-need-it%ef%bf%bc/",
+      "type": "Artikel",
+      "title": "What is Branded Content Video Production? FYI: You Need It!￼",
+      "action": "BRON_BEWAARD_LATER_UITWERKEN",
+      "destination": "",
+      "assessment": "Eigen zoekintentie over branded content, niet gelijk aan company overview. Dove-cijfers en voorbeeldstatus later controleren.",
+      "backup_sha256": "3d59f8093d21d407cbd7d9c68cf841037f886188613f9b3917fbac713215d447"
+    },
+    {
+      "old_path": "/why-video-testimonials-are-more-powerful-than-written-reviews/",
+      "type": "Artikel",
+      "title": "Why Video Testimonials Are More Powerful Than Written Reviews",
+      "action": "BRON_BEWAARD_LATER_UITWERKEN",
+      "destination": "",
+      "assessment": "Vergelijkend informatieartikel behouden. Later genuanceerd uitleggen wanneer video en geschreven reviews elkaar aanvullen, zonder automatische authenticiteits- of conversiebelofte.",
+      "backup_sha256": "da20e75f40bd22b5d571e098be819ef3184c0a471f006e529661d1b8b7ca15de"
+    },
+    {
+      "old_path": "/why-your-business-needs-corporate-video-production-in-brisbane%ef%bf%bc/",
+      "type": "Artikel",
+      "title": "Why Your Business Needs Corporate Video Production in Brisbane￼",
+      "action": "BRON_BEWAARD_LATER_UITWERKEN",
+      "destination": "",
+      "assessment": "Informatieve lokale gids behouden. Oude prijsclaims niet overnemen zonder aansluiting op huidig maatwerkbeleid. Geen ongefundeerde resultaten.",
+      "backup_sha256": "67fff874798ecdd8082815f036bccccf15177655975922b569cdc436bbbd1816"
+    },
+    {
+      "old_path": "/your-company-overview-video-essential-tips-and-strategies/",
+      "type": "Artikel",
+      "title": "Your Company Overview Video: Essential Tips and Strategies",
+      "action": "REDIRECT_VOORBEREID",
+      "destination": "/what-should-a-company-profile-video-include/",
+      "assessment": "De nieuwe gids behandelt doelgroep, kernboodschap, interviews, beeldkeuze en vervolgstap.",
+      "backup_sha256": ""
+    }
+  ]
+}
