@@ -27,10 +27,16 @@ BEWAARDE OUDE INHOUD
 Op expliciete keuze van Rico zijn 14 oudere artikelen voorlopig alleen als bron bewaard. Ze zijn niet als pagina gepubliceerd en geven op de nieuwe host een echte 404. Vijf oude auteurs-/categoriearchieven zijn evenmin gepubliceerd. Geen algemene redirect naar Home toegevoegd. De bronbestanden en oude hosting blijven behouden.
 
 VOOR DE VERVOLGCONTROLE
-- Nieuwe site via gewone domeinroute in browser controleren zodra lokale DNS-cache is bijgewerkt.
+- AFGEROND: nieuwe site via gewone domeinroute in browser gecontroleerd. Alle 36 pagina’s en 82 redirects ook via normale DNS-route geslaagd.
 - Elsa bevestigt ontvangst van de reeds ontvangen Studio Ninja-testlead in haar mailbox. Lead 7162194 bevat de juiste antwoorden. Geen extra testaanvraag verstuurd bij deze livegang.
 - GA4 meet-ID en toestemming zijn voorbereid en getest. Nieuwe live-events in Realtime nog bevestigen.
-- Google Rich Results URL-test, sitemapindiening en Search Console-monitoring afronden zodra Google de nieuwe domeinroute gebruikt.
+- AFGEROND: Google Rich Results URL-tests voor project en artikel geslaagd met vier geldige items per pagina. Alleen niet-kritieke aanvullingen gemeld.
+- AFGEROND: sitemap.xml ingediend en Succesvol verwerkt. Alle drie deelsitemaps Succesvol, 8 video’s herkend.
+- AFGEROND: 12 prioriteitspagina’s voor herindexatie aangeboden en door Google geaccepteerd. Dit is geen belofte van onmiddellijke herindexatie of ranking.
+- VERVOLG: Search Console blijven volgen voor verwerking, indexatie en mogelijke crawlmeldingen.
 - Productiebranchbescherming nog beoordelen. Er is geen bescherming ingesteld of abonnement aangeschaft.
 - Eventuele laatste visuele details en oudere artikelen later uitwerken.
 - Bing is op verzoek overgeslagen. Automatische Google-reviews uitgesteld. Handmatige reviewbalk blijft actief met de gecontroleerde stand.
+
+NACONTROLE 3 DECEMBER 2026
+Normale bereikbaarheid en DNS-verwerking bevestigd. Liveformulier laadt met de afgesproken velden en verplichte budgetkeuze. Mobiel past de verzendknop binnen het formulierframe. Analytics wordt pas na toestemming geladen. Geen nieuwe testlead verstuurd. Zie GOOGLE-INDEXATIE-2026-12-03.json voor de exacte twaalf URL’s en officiële rich-resulttestlinks.

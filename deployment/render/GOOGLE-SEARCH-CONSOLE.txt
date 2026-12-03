@@ -12,3 +12,6 @@ BIJ DE LIVEGANG
 - Dien pas na omschakeling de echte productiesitemap in. Nooit de testsitemap indienen.
 - Vergelijk verkeer en indexatie met de bestaande site en volg 404's en redirects.
 - Het domein blijft gelijk, dus geen adreswijziging aanvragen.
+
+UITGEVOERD 3 DECEMBER 2026
+Productiesitemap https://eyetell.com.au/sitemap.xml is ingediend en Succesvol verwerkt. Alle drie de deelsitemaps zijn gelezen. Twaalf prioriteitspagina’s zijn afzonderlijk voor herindexatie aangeboden, met bevestiging Indexering aangevraagd. Nieuwe inhoud en rich-resultweergave zijn niet onmiddellijk gegarandeerd. Exacte resultaten: GOOGLE-INDEXATIE-2026-12-03.json.
