@@ -1,0 +1,389 @@
+{
+  "checked_at": "2026-12-03",
+  "priceRange": "AUD 2,000 to AUD 30,000+ (excl. GST), quoted individually",
+  "price_source": "https://eyetell.com.au/video-production-costs/",
+  "datePublished_source": "Original WordPress post metadata. UTC confirmed against original Yoast sitemap lastmod offsets.",
+  "dateModified": "2026-11-28T18:41:03Z",
+  "dateModified_source_commit": "f357add4345978c09465c90e0002a4b87f33b944",
+  "videos": [
+    {
+      "id": "1174269745",
+      "uploadDate": "2026-03-17T05:51:07+00:00",
+      "source": "https://vimeo.com/1174269745",
+      "source_field": "VideoObject.uploadDate in Vimeo page JSON-LD"
+    },
+    {
+      "id": "1185355300",
+      "uploadDate": "2026-04-22T01:24:04+00:00",
+      "source": "https://vimeo.com/1185355300",
+      "source_field": "VideoObject.uploadDate in Vimeo page JSON-LD"
+    },
+    {
+      "id": "796114550",
+      "uploadDate": "2023-02-05T23:21:16+00:00",
+      "source": "https://vimeo.com/796114550",
+      "source_field": "VideoObject.uploadDate in Vimeo page JSON-LD"
+    },
+    {
+      "id": "1062228292",
+      "uploadDate": "2025-03-04T00:47:48+00:00",
+      "source": "https://vimeo.com/1062228292",
+      "source_field": "VideoObject.uploadDate in Vimeo page JSON-LD"
+    },
+    {
+      "id": "1174653382",
+      "uploadDate": "2026-03-18T06:27:55+00:00",
+      "source": "https://vimeo.com/1174653382",
+      "source_field": "VideoObject.uploadDate in Vimeo page JSON-LD"
+    },
+    {
+      "id": "1113130446",
+      "uploadDate": "2025-08-26T06:32:17+00:00",
+      "source": "https://vimeo.com/1113130446",
+      "source_field": "VideoObject.uploadDate in Vimeo page JSON-LD"
+    },
+    {
+      "id": "1133701316",
+      "uploadDate": "2025-11-05T03:47:24+00:00",
+      "source": "https://vimeo.com/1133701316",
+      "source_field": "VideoObject.uploadDate in Vimeo page JSON-LD"
+    },
+    {
+      "id": "999380904",
+      "uploadDate": "2024-08-16T04:30:54+00:00",
+      "source": "https://vimeo.com/999380904",
+      "source_field": "VideoObject.uploadDate in Vimeo page JSON-LD"
+    }
+  ],
+  "pages": [
+    {
+      "path": "index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "e56d32986702b0e14fdefac66da8e2032f29a51485d0dc64a4bd5d2b54945e1a"
+    },
+    {
+      "path": "phibion-main-client-success-story-lynas-rare-earths/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 1
+      },
+      "sha256": "067a075c3a89e6f8205d3fbb1f10c869591be574dde5cfe690fcaf0a4e6d58cd"
+    },
+    {
+      "path": "level_electrical_sungrow_project_overview/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 1
+      },
+      "sha256": "29b6b43b86192a6b0b851182fc6d382e0ba59ddb50ceaec03f8abb7b08a8fe54"
+    },
+    {
+      "path": "contact/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "cc007413cfa10555316d9aa88f243904dc8bf26b491e0029f3f4ef29a57d6262"
+    },
+    {
+      "path": "recruitment-video-certainty-wealth/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 1
+      },
+      "sha256": "f09d6513ecdf672c7c241852f1ee8ed70533fb50c985f13d47c60b604244a56e"
+    },
+    {
+      "path": "case-study-videos-to-drive-sales-and-marketing/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 1,
+        "VideoObject": 0
+      },
+      "sha256": "745fcc3aa34f148935b39e1c34793af5b00f5576fe6af8e3d5c0d3d7012dfab8"
+    },
+    {
+      "path": "youve-seen-the-ai-videos-whats-your-take/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 1,
+        "VideoObject": 0
+      },
+      "sha256": "4e2eb668bc6fa9b0a1eb1289013b58a215a2a7ccf10f419fdb75cf2cae67fab4"
+    },
+    {
+      "path": "bni-awards-night/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 1
+      },
+      "sha256": "1ff8bc5df54420af9a6f03253b35724e02ba7e8d7177786a59cee5cf4140322c"
+    },
+    {
+      "path": "video-portfolio-eyetell/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "515223e0b63015ce6ef7fd64243dff43b4a9cefa85f41e3d76a2589036b3ef99"
+    },
+    {
+      "path": "construction-video-production-australia/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 1,
+        "VideoObject": 0
+      },
+      "sha256": "1cb1c214d854ce591a22e65eaefd498f220b260764ba21e12c149b77ff37e898"
+    },
+    {
+      "path": "tips-and-tricks-for-perfecting-your-on-camera-presence/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 1,
+        "VideoObject": 0
+      },
+      "sha256": "4bed26ad815e184fe555949d4c59aac876d5de4a047f4b45b95b057254e3f968"
+    },
+    {
+      "path": "what-should-a-company-profile-video-include/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 1,
+        "VideoObject": 0
+      },
+      "sha256": "84ab1acd3f7e2182750306a2acb6a3b1b82235765bb4b52494d44a9451b3e699"
+    },
+    {
+      "path": "redmond-gary-instruction-video/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 1
+      },
+      "sha256": "90a795ed1e16de47af27e84347ca52c5c6ad4b592886057854ed53276b5bba39"
+    },
+    {
+      "path": "video-production-costs/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "2cf43f2f3e6fa4fa490983216ece39b14d8b383a1413f8653217b3c143bccb84"
+    },
+    {
+      "path": "how-much-does-video-production-cost-in-australia/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 1,
+        "VideoObject": 0
+      },
+      "sha256": "ffab1497471f2d06889b146ae97e4caca78867072bc954b215544e9f76235dc3"
+    },
+    {
+      "path": "about/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "daa61c010c25f27ffb4cc24908d925bb3b5fc1c0160e98f0c34873067bdbd1fa"
+    },
+    {
+      "path": "blog/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "07a671ada703bfa86c7a9c575bb19112c3ab97815592263c4069427cfb2518f8"
+    },
+    {
+      "path": "vantagepoint-case-study-video/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 1
+      },
+      "sha256": "d98c5af180cde11dbb6bcd982c21c48c29d6d4963b63e632deab3a6cd3ae9493"
+    },
+    {
+      "path": "privacy-statement/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "b134c07730a4608d8d6fbfc3cb010bdb7a8560692b2df4e9e7c0963ed4b422f4"
+    },
+    {
+      "path": "terms-and-conditions/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "311a297599800ba8483f7e34bdee4063847f8723984854c298e83e45bedb220d"
+    },
+    {
+      "path": "locations/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "3fe55b62fd326fba4da0fc47df92c58f17636ec43282e3e117cadd8ddf42e860"
+    },
+    {
+      "path": "locations/gold-coast/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "cfcde7b212c2c21eb01c977885f74964cc33d3ea84393d61387abb3f93a720d8"
+    },
+    {
+      "path": "locations/brisbane/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "b61967c15329c50041a449074d951ceda40f342f5a3b57339ef45df2095e49e9"
+    },
+    {
+      "path": "joy-joy-social-media-promotional-video/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 1
+      },
+      "sha256": "26c63a35eaeeb285d6f71c2303f48142db8b7169fdd89eac90743fb70579789c"
+    },
+    {
+      "path": "drone-videography-gold-coast-licensed-aerial-video/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 1,
+        "VideoObject": 0
+      },
+      "sha256": "06cbd8c6ddc633f173d73d8a944e3b9a17b7aa7af86987a96f7a19e258b0dc67"
+    },
+    {
+      "path": "cookies/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "7cff3a07dd9941241246abd60351d6b892849e28f3eb7ee182569cb5718e214a"
+    },
+    {
+      "path": "services/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "792ccf31efea1e18af7603bd46c1233125837c3342500d176721e4f72060fd76"
+    },
+    {
+      "path": "services/recruitment-video-production/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "1f72c808f3a5d9310ec32a9777d070adcb6fa0ddd41e00ad34f49984f7748305"
+    },
+    {
+      "path": "services/corporate-video-production/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "27bbc836bf037b19862940d57e3db17a74acc4c5784b93b901a151ad710372cd"
+    },
+    {
+      "path": "services/event-video-production/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "4ff7c0d4496c0d3537465be8e2c894d29ebb4ffbb85bb068defbeda35e0a6c66"
+    },
+    {
+      "path": "services/testimonial-video-production/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "de01619da970940be8ddf36e65068977d01b4efee75394f8b6422bb07fdf9edd"
+    },
+    {
+      "path": "services/social-media-video-production/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "3c99b109eea2ab45e5f62f4d34c6cf69e9bb247057c0a9035621dbd60bfbdac1"
+    },
+    {
+      "path": "services/training-video-production/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "ffca0cb1d869c02be045ce3a3517d7ab58c383537d9d2a6d1757434795c92af5"
+    },
+    {
+      "path": "reviews/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 0
+      },
+      "sha256": "0a8dcaa9918d0f8d35bf7d7af41e1fae48e81dac79710671c356e2e33b331cb7"
+    },
+    {
+      "path": "blue-economy-crc-corporate-overview-video/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 0,
+        "VideoObject": 1
+      },
+      "sha256": "8a16794cdbb6d5380e0bdf3af6ec0e75e3a80d964ac658994fced4c9d3ec2c0a"
+    },
+    {
+      "path": "what-goes-into-producing-a-video-ad-for-paid-marketing/index.html",
+      "changes": {
+        "LocalBusiness": 1,
+        "Article": 1,
+        "VideoObject": 0
+      },
+      "sha256": "c208da68ff166391d2fa163a43b4ece1a98375177922e95165b191a40f5e46b5"
+    }
+  ],
+  "counts": {
+    "LocalBusiness": 36,
+    "Article": 8,
+    "VideoObject": 8
+  }
+}
