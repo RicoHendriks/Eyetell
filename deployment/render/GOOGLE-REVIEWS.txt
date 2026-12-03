@@ -12,3 +12,6 @@ Na keuze van een geschikte Google Business-koppeling of reviewprovider:
 
 Google Places Details kan rating en userRatingCount leveren. Als die route wordt gekozen, zijn configuratie, toepasselijke voorwaarden en mogelijk gebruikskosten nodig. Dit bestand is geen geactiveerde Places-integratie.
 Bron: https://developers.google.com/maps/documentation/places/web-service/place-details
+
+STATUS 3 DECEMBER 2026
+Handmatige momentopname vernieuwd: 5.0 uit 44 reviews, drie nieuwste citaten met bronlinks. Automatische GBP API-aanvraag afgewezen zonder specifieke reden. Op verzoek uitgesteld. Geen API-sleutels of facturering geactiveerd.

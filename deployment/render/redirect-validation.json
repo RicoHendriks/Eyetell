@@ -1,0 +1,520 @@
+{
+  "checked_at": "2026-12-03",
+  "logical_redirects": 78,
+  "render_rules": 130,
+  "destinations_and_fragments_valid": true,
+  "chains": 0,
+  "loops": 0,
+  "pending_old_urls": 23,
+  "activated": false,
+  "excluded_existing_resource": "/index.html",
+  "routes": [
+    {
+      "source": "/about.html",
+      "destination": "/about/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/blue-economy-crc-corporate-overview-video.html",
+      "destination": "/blue-economy-crc-corporate-overview-video/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/bni-awards-night.html",
+      "destination": "/bni-awards-night/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/brisbane.html",
+      "destination": "/locations/brisbane/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/contact.html",
+      "destination": "/contact/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/cookies.html",
+      "destination": "/cookies/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/corporate-video-production.html",
+      "destination": "/services/corporate-video-production/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/event-video-production.html",
+      "destination": "/services/event-video-production/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/gold-coast.html",
+      "destination": "/locations/gold-coast/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/joy-joy-social-media-promotional-video.html",
+      "destination": "/joy-joy-social-media-promotional-video/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/level-electrical.html",
+      "destination": "/level_electrical_sungrow_project_overview/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/locations.html",
+      "destination": "/locations/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/phibion.html",
+      "destination": "/phibion-main-client-success-story-lynas-rare-earths/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/portfolio.html",
+      "destination": "/video-portfolio-eyetell/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/privacy-statement.html",
+      "destination": "/privacy-statement/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/recruitment-video-certainty-wealth.html",
+      "destination": "/recruitment-video-certainty-wealth/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/recruitment-video-production.html",
+      "destination": "/services/recruitment-video-production/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/redmond-gary-instruction-video.html",
+      "destination": "/redmond-gary-instruction-video/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/reviews.html",
+      "destination": "/reviews/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/services.html",
+      "destination": "/services/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/social-media-video-production.html",
+      "destination": "/services/social-media-video-production/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/terms-and-conditions.html",
+      "destination": "/terms-and-conditions/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/testimonial-video-production.html",
+      "destination": "/services/testimonial-video-production/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/training-video-production.html",
+      "destination": "/services/training-video-production/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/vantagepoint.html",
+      "destination": "/vantagepoint-case-study-video/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/video-production-costs.html",
+      "destination": "/video-production-costs/",
+      "reason": "Former preview HTML filename"
+    },
+    {
+      "source": "/about-eyetell-video-production-gold-coast",
+      "destination": "/about/",
+      "reason": "Old public URL"
+    },
+    {
+      "source": "/case-study-video-packages",
+      "destination": "/video-production-costs/",
+      "reason": "Old public URL"
+    },
+    {
+      "source": "/category/client-success-stories",
+      "destination": "/video-portfolio-eyetell/#type-stories",
+      "reason": "Old public URL"
+    },
+    {
+      "source": "/category/company-overview-videos",
+      "destination": "/video-portfolio-eyetell/#type-corporate",
+      "reason": "Old public URL"
+    },
+    {
+      "source": "/category/recruitment-video-marketing",
+      "destination": "/video-portfolio-eyetell/#type-recruitment",
+      "reason": "Old public URL"
+    },
+    {
+      "source": "/category/social-media-videos",
+      "destination": "/video-portfolio-eyetell/#type-social",
+      "reason": "Old public URL"
+    },
+    {
+      "source": "/client-testimonial-video-production",
+      "destination": "/services/testimonial-video-production/",
+      "reason": "Old public URL"
+    },
+    {
+      "source": "/our-video-marketing-services",
+      "destination": "/services/",
+      "reason": "Old public URL"
+    },
+    {
+      "source": "/testimonial-sanjay-shah-founder-of-visionary-digital-studios",
+      "destination": "/reviews/#sanjay-shah",
+      "reason": "Old public URL"
+    },
+    {
+      "source": "/video-case-studies",
+      "destination": "/services/testimonial-video-production/",
+      "reason": "Old public URL"
+    },
+    {
+      "source": "/video-portfolio-eyetel",
+      "destination": "/video-portfolio-eyetell/",
+      "reason": "Old public URL"
+    },
+    {
+      "source": "/video-testimonial-georgina-howard",
+      "destination": "/reviews/#georgina-howard",
+      "reason": "Old public URL"
+    },
+    {
+      "source": "/video-testimonial-marlie-van-doorn",
+      "destination": "/reviews/#marlie-van-doorn",
+      "reason": "Old public URL"
+    },
+    {
+      "source": "/privacy-policy",
+      "destination": "/privacy-statement/",
+      "reason": "Old public URL"
+    },
+    {
+      "source": "/americold-partner-success-story/",
+      "destination": "/video-portfolio-eyetell/#project-americold-partner-success-story",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/auzi-insurance-social-media-content-video/",
+      "destination": "/video-portfolio-eyetell/#project-auzi-insurance-social-media-content-video",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/battshell-product-promotional-video/",
+      "destination": "/video-portfolio-eyetell/#project-battshell-product-promotional-video",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/bni-client-success-story/",
+      "destination": "/video-portfolio-eyetell/#project-bni-client-success-story",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/brycsys-real-serve-client-success-story/",
+      "destination": "/video-portfolio-eyetell/#project-brycsys-real-serve-client-success-story",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/burrana-company-overview-video/",
+      "destination": "/video-portfolio-eyetell/#project-burrana-company-overview-video",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/certainty-wealth-behind-the-scenes/",
+      "destination": "/video-portfolio-eyetell/#project-certainty-wealth-behind-the-scenes",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/certainty-wealth-meet-the-team/",
+      "destination": "/video-portfolio-eyetell/#project-certainty-wealth-meet-the-team",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/clean-like-a-pro-social-media-content/",
+      "destination": "/video-portfolio-eyetell/#project-clean-like-a-pro-social-media-content",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/cw-group-educational-video/",
+      "destination": "/video-portfolio-eyetell/#project-cw-group-educational-video",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/employee-testimonial-queensland-government/",
+      "destination": "/video-portfolio-eyetell/#project-employee-testimonial-queensland-government",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/freedom-forklifts-atpac-client-success-video/",
+      "destination": "/video-portfolio-eyetell/#project-freedom-forklifts-atpac-client-success-video",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/freedom-forklifts-company-profile-video/",
+      "destination": "/video-portfolio-eyetell/#project-freedom-forklifts-company-profile-video",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/hard-surface-cleaners-promotional-video/",
+      "destination": "/video-portfolio-eyetell/#project-hard-surface-cleaners-promotional-video",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/hr-hair-extensions-online-advertisment-video/",
+      "destination": "/video-portfolio-eyetell/#project-hr-hair-extensions-online-advertisment-video",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/joy-joy-company-profile-video/",
+      "destination": "/video-portfolio-eyetell/#project-joy-joy-company-profile-video",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/la-femme-client-success-story/",
+      "destination": "/video-portfolio-eyetell/#project-la-femme-client-success-story",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/la-femme-documentary-style-profile-video/",
+      "destination": "/video-portfolio-eyetell/#project-la-femme-documentary-style-profile-video",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/lisa-jones-personal-branding-video/",
+      "destination": "/video-portfolio-eyetell/#project-lisa-jones-personal-branding-video",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/markilux_project_overview/",
+      "destination": "/video-portfolio-eyetell/#project-markilux_project_overview",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/my_solas/",
+      "destination": "/video-portfolio-eyetell/#project-my_solas",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/myassista-client-success-story/",
+      "destination": "/video-portfolio-eyetell/#project-myassista-client-success-story",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/parsons-law-company-overview-video/",
+      "destination": "/video-portfolio-eyetell/#project-parsons-law-company-overview-video",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/recruitment-video-control-pest-management/",
+      "destination": "/video-portfolio-eyetell/#project-recruitment-video-control-pest-management",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/recruitment-video-my-therapy-space/",
+      "destination": "/video-portfolio-eyetell/#project-recruitment-video-my-therapy-space",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/recruitment-video-savant-private/",
+      "destination": "/video-portfolio-eyetell/#project-recruitment-video-savant-private",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/recruitment-video-she-com/",
+      "destination": "/video-portfolio-eyetell/#project-recruitment-video-she-com",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/relax-for-life-company-overview-video/",
+      "destination": "/video-portfolio-eyetell/#project-relax-for-life-company-overview-video",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/relax-for-life-social-media-advertisement/",
+      "destination": "/video-portfolio-eyetell/#project-relax-for-life-social-media-advertisement",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/relax-for-life-social-media-content-ads/",
+      "destination": "/video-portfolio-eyetell/#project-relax-for-life-social-media-content-ads",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/safiery-youtube-shorts-video/",
+      "destination": "/video-portfolio-eyetell/#project-safiery-youtube-shorts-video",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/she-com-event-promotional-video/",
+      "destination": "/video-portfolio-eyetell/#project-she-com-event-promotional-video",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/she-com-start-up-program/",
+      "destination": "/video-portfolio-eyetell/#project-she-com-start-up-program",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/the-thirty-two-client-success-story-video/",
+      "destination": "/video-portfolio-eyetell/#project-the-thirty-two-client-success-story-video",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/transformations-charity-overview-video/",
+      "destination": "/video-portfolio-eyetell/#project-transformations-charity-overview-video",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/unlckd-instagram-sponsored-reel-2/",
+      "destination": "/video-portfolio-eyetell/#project-unlckd-instagram-sponsored-reel-2",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/unlckd-instagram-sponsored-reel/",
+      "destination": "/video-portfolio-eyetell/#project-unlckd-instagram-sponsored-reel",
+      "reason": "Matching film retained in portfolio"
+    },
+    {
+      "source": "/wallys-master-blaster-company-overview-video/",
+      "destination": "/video-portfolio-eyetell/#project-wallys-master-blaster-company-overview-video",
+      "reason": "Matching film retained in portfolio"
+    }
+  ],
+  "remaining_old_urls": [
+    {
+      "oud_pad": "/author/eyetell-vid-274/",
+      "paginatype": "Auteursarchief",
+      "titel": "author/eyetell-vid-274"
+    },
+    {
+      "oud_pad": "/author/supportwavedigitaldesign-com/",
+      "paginatype": "Auteursarchief",
+      "titel": "author/supportwavedigitaldesign-com"
+    },
+    {
+      "oud_pad": "/category/blog/",
+      "paginatype": "Categoriearchief",
+      "titel": "category/blog"
+    },
+    {
+      "oud_pad": "/category/educational-videos/",
+      "paginatype": "Categoriearchief",
+      "titel": "category/educational-videos"
+    },
+    {
+      "oud_pad": "/category/promotional-videos/",
+      "paginatype": "Categoriearchief",
+      "titel": "category/promotional-videos"
+    },
+    {
+      "oud_pad": "/category/uncategorised/",
+      "paginatype": "Categoriearchief",
+      "titel": "category/uncategorised"
+    },
+    {
+      "oud_pad": "/dont-overlook-event-videography-here-is-why%ef%bf%bc/",
+      "paginatype": "Artikel",
+      "titel": "Don’t Overlook Event Videography: Here is Why!￼"
+    },
+    {
+      "oud_pad": "/here-is-why-video-marketing-is-so-powerful%ef%bf%bc/",
+      "paginatype": "Artikel",
+      "titel": "Here is Why Video Marketing is So Powerful!￼"
+    },
+    {
+      "oud_pad": "/how-corporate-recruitment-videos-can-attract-top-talent/",
+      "paginatype": "Artikel",
+      "titel": "How Corporate Recruitment Videos Can Attract Top Talent"
+    },
+    {
+      "oud_pad": "/how-to-prepare-for-a-professional-video-shoot/",
+      "paginatype": "Artikel",
+      "titel": "How to Prepare for a Professional Video Shoot"
+    },
+    {
+      "oud_pad": "/industrial-case-study-videos/",
+      "paginatype": "Pagina",
+      "titel": "Case Study Videos for Industrial, Construction & Technical Businesses – Eyetell"
+    },
+    {
+      "oud_pad": "/micro-series-are-like-mini-netflix-shows/",
+      "paginatype": "Artikel",
+      "titel": "Micro-series are like mini Netflix shows"
+    },
+    {
+      "oud_pad": "/the-essential-video-checklist-what-every-business-needs/",
+      "paginatype": "Artikel",
+      "titel": "The Essential Video Checklist: What Every Business Needs"
+    },
+    {
+      "oud_pad": "/the-impact-of-video-marketing-for-businesses-in-gold-coast-brisbane/",
+      "paginatype": "Artikel",
+      "titel": "The Impact of Video Marketing for Your Gold Coast and Brisbane Businesses"
+    },
+    {
+      "oud_pad": "/the-power-of-short-video-ads/",
+      "paginatype": "Artikel",
+      "titel": "The Power of Short Video Ads: Trends & Why Quality Matters"
+    },
+    {
+      "oud_pad": "/the-seo-impact-of-client-success-story-videos/",
+      "paginatype": "Artikel",
+      "titel": "The SEO Impact of Client Success Story Videos"
+    },
+    {
+      "oud_pad": "/unlocking-the-potential-of-video-marketing/",
+      "paginatype": "Artikel",
+      "titel": "Unlocking The Potential Of Video Marketing"
+    },
+    {
+      "oud_pad": "/video-marketing-in-social-media-ads-why-its-a-must/",
+      "paginatype": "Artikel",
+      "titel": "Video Marketing in Social Media Ads: Why It’s a Must in 2026"
+    },
+    {
+      "oud_pad": "/video-marketing-trends-in-2026-eyetell/",
+      "paginatype": "Artikel",
+      "titel": "Anticipating Video Marketing Trends in 2026"
+    },
+    {
+      "oud_pad": "/what-is-branded-content-video-production-fyi-you-need-it%ef%bf%bc/",
+      "paginatype": "Artikel",
+      "titel": "What is Branded Content Video Production? FYI: You Need It!￼"
+    },
+    {
+      "oud_pad": "/why-video-testimonials-are-more-powerful-than-written-reviews/",
+      "paginatype": "Artikel",
+      "titel": "Why Video Testimonials Are More Powerful Than Written Reviews"
+    },
+    {
+      "oud_pad": "/why-your-business-needs-corporate-video-production-in-brisbane%ef%bf%bc/",
+      "paginatype": "Artikel",
+      "titel": "Why Your Business Needs Corporate Video Production in Brisbane￼"
+    },
+    {
+      "oud_pad": "/your-company-overview-video-essential-tips-and-strategies/",
+      "paginatype": "Artikel",
+      "titel": "Your Company Overview Video: Essential Tips and Strategies"
+    }
+  ]
+}

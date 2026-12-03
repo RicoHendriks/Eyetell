@@ -1,7 +1,7 @@
 GOOGLE ANALYTICS 4
 Measurement ID: G-WL2RL6JBJ9
 Property ID door Rico aangeleverd: 448210022
-De koppeling tussen deze twee IDs is nog niet in het Google Analytics-account bevestigd.
+De koppeling is op 3 december 2026 in Google Analytics bevestigd. Account Eyetell 320050200, property Eyetell 448210022, webstream Eyetell 8417195683, URL https://www.eyetell.com.au, meet-ID G-WL2RL6JBJ9. De stream ontvangt verkeer van de bestaande website. Dit is geen ontvangsttest van de nieuwe productieversie.
 
 Alleen actief op HTTPS eyetell.com.au en www.eyetell.com.au met data-environment production.
 Previewdomeinen laden geen Google Analytics-tag.

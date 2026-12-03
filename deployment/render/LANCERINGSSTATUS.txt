@@ -1,13 +1,33 @@
 LANCERINGSSTATUS EYETELL
 Bijgewerkt 3 december 2026.
 
-AFGEROND: Overeenkomst Elsa ontvangen en verwerkt in de websitevoorwaarden.
-AFGEROND: Privacy- en cookiepagina bijgewerkt, onder meer gebruik beeldmateriaal, licenties, opslag en huidige websiteproviders.
-AFGEROND: Reviewdraft-meldingen verwijderd van alle drie juridische pagina's.
-AFGEROND: Juridische pagina's voorbereid voor indexatie op productie. Previews blijven noindex.
+AFGEROND
+- Elsa eigenaar van EyetellStudio/Eyetell. RicoHendriks heeft schrijfrechten. ChatGPT-koppeling beperkt tot deze repository.
+- Vaste Render-testwebsite actief op https://eyetell-sandbox.onrender.com vanuit sandbox. Automatische publicatie gecontroleerd.
+- Testwebsite noindex op HTML en via X-Robots-Tag. Geen productiesitemap, Analytics of actieve Studio Ninja-verzending.
+- Overeenkomst verwerkt. Juridische pagina's van conceptstatus afgehaald.
+- Studio Ninja-dienstnamen en budgetkeuzes aangepast. Testlead 7162194 correct ontvangen. Meldingen staan aan.
+- GA4-property 448210022 en meet-ID G-WL2RL6JBJ9 in Elsa's account bevestigd. Toestemmingsgestuurde integratie voorbereid.
+- Search Console: Elsa eigenaar, Rico volledige toegang. Bestaande HTML-verificatie actief. Extra DNS-bewijs geplaatst, nog opnieuw verifiëren.
+- Reviewbalk handmatig bijgewerkt: 5.0 uit 44, gecontroleerd 3 december 2026. Drie nieuwste citaten met bronvermelding. Mobiele bediening gecontroleerd.
 
-Nog open: Render aansluiten, accounttoegang/rechten voor Elsa en Rico, productiebranch beschermen, echte Google-reviewkoppeling activeren, Analytics op het productiedomein en de juiste property controleren, Search Console/Bing verifiëren, migratie en redirects toepassen, definitieve productie- en formuliercontrole, expliciet lanceringsakkoord.
-Het verwerken van de overeenkomst is afgerond. Dit is geen verklaring dat een onafhankelijke juridische toets is uitgevoerd.
+VOORBEREID
+- Productievoorbeeld wijst naar EyetellStudio/Eyetell, branch production, domein eyetell.com.au.
+- Render-redirects met bestaande bestemmingen en ankers gecontroleerd. Aantallen en resterende oude URL's staan in redirect-validation.json en remaining-old-urls.csv.
+- Privacyredirect inbegrepen na afronding juridische teksten. Geen algemene redirect naar Home.
+- Productiebuild blijft geblokkeerd totdat de geteste versie expliciet is goedgekeurd.
 
-AFGEROND: Studio Ninja-dienstnamen en budgetkeuzes aangepast. Testlead 7162194 ontvangen met alle antwoorden. E-mailmeldingen staan aan. Ontvangst in Elsa’s mailbox nog te bevestigen.
-VOORBEREID EN GETEST: GA4 G-WL2RL6JBJ9, alleen productiehostnames en na toestemming. Geen echte productie-events verzonden of Realtime-ontvangst bevestigd.
+NOG TE DOEN VOOR LIVEGANG
+- Ontvangst van testmelding in Elsa's eigen mailbox bevestigen.
+- Resterende oudere artikelen en archieven beoordelen voor behoud, passende samenvoeging of bewuste verwijdering. De 38 overige portfoliofilms zijn aanwezig als afspeelbare portfolio-items en hebben passende ankerredirects voorbereid.
+- Extra Search Console-DNS-verificatie opnieuw controleren. Bestaand verificatiebestand behouden totdat DNS-verificatie bevestigd is. Bing-toegang/verificatie afronden.
+- Productiebranch en passende toegangsbeveiliging instellen bij de goedgekeurde release.
+- Expliciet akkoord op geteste versie vastleggen, daarna productie-service aanmaken en redirects instellen.
+- Huidige WordPress-site en media back-uppen. DNS pas omschakelen in de afgesproken lanceringsstap. E-mailrecords behouden.
+- Op echt domein indexatie, sitemap, canonicals, 301-responsen, Analytics na toestemming, formulier en mobiele weergave controleren.
+- Goedgekeurde livecommit vastleggen voor herstel.
+
+UITGESTELD
+- Automatische Google-reviewkoppeling na afgewezen API-aanvraag. Geen betaalde alternatieve koppeling geactiveerd. Handmatige reviewbalk blijft zichtbaar.
+
+Dit is een voortgangsoverzicht, geen onafhankelijk juridisch oordeel. Er is nog geen productiebranch aangemaakt en geen website- of e-mail-DNS omgezet.
