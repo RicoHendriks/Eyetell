@@ -31,3 +31,9 @@ UITGESTELD
 - Automatische Google-reviewkoppeling na afgewezen API-aanvraag. Geen betaalde alternatieve koppeling geactiveerd. Handmatige reviewbalk blijft zichtbaar.
 
 Dit is een voortgangsoverzicht, geen onafhankelijk juridisch oordeel. Er is nog geen productiebranch aangemaakt en geen website- of e-mail-DNS omgezet.
+
+BEOORDELING OUDE INHOUD, 3 DECEMBER 2026
+23 URL's beoordeeld. Vier extra samenvoegingen voorbereid: blogcategorie, industriele klantcases, company-overview-planning en voorbereiding op de videoshoot.
+Rico kiest: 14 overige artikelen eerst alleen bewaren en later uitwerken. De originele teksten en URL's zijn met controlecodes opgeslagen in deployment/migration/legacy-content, buiten de website-uitvoer. Deze bronbackup is geen publicatie en houdt oude URL's na de hostingomzetting niet vanzelf bereikbaar.
+Vijf auteurs-/categoriearchieven vragen nog een definitieve beslissing. Voor de 14 artikelen moet vóór de domeinomzetting alsnog een publieke behouds- of verwijderingskeuze worden uitgevoerd. De huidige site is niet gewijzigd.
+Details: legacy-url-assessment.csv en legacy-url-assessment.json.
