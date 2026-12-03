@@ -1,0 +1,52 @@
+{
+  "date": "2026-12-03",
+  "approval": "Rico requested launch now, final details tomorrow",
+  "production_commit": "51a6de7e9d3dd415de195b9a0230ed52a08dfd6e",
+  "tested_sandbox_commit": "64ec70be9075ce2cca5b25aaf6f526387425fa24",
+  "render_service": "srv-dc8bpntg1s2s739c1360",
+  "render_blueprint": "exs-dc8bpk5g1s2s739c0ob0",
+  "render_deployment": "dep-dc8bpodg1s2s739c16l0",
+  "build_status": "Live in Render, production build successful",
+  "domain": "eyetell.com.au",
+  "dns_changes": [
+    {
+      "type": "A",
+      "name": "@",
+      "old": "45.76.123.253",
+      "new": "216.24.57.1",
+      "ttl": 600
+    },
+    {
+      "type": "CNAME",
+      "name": "www",
+      "old": "eyetell.com.au.",
+      "new": "eyetell-live.onrender.com.",
+      "ttl": 3600
+    }
+  ],
+  "mail_records_changed": false,
+  "old_hosting_retained": true,
+  "redirect_rules_installed": 138,
+  "production_noindex_header": false,
+  "render_subdomain": "disabled",
+  "domain_verification": "Both domains Verified; both certificates Certificate Issued, confirmed in Render UI",
+  "legacy_articles": "14 source-backed-up articles intentionally not published at user request",
+  "rollback": "Restore A @ to 45.76.123.253 and CNAME www to eyetell.com.au. Old hosting remains. DNS cache propagation applies.",
+  "live_http_check": {
+    "method": "Direct Render IPv4 resolution with full public TLS certificate and hostname verification. Does not bypass DNS caches for normal visitors.",
+    "pages_passed": 36,
+    "redirects_passed": 82,
+    "sitemap_available": true,
+    "indexable": true,
+    "www_redirect": "301 to https://eyetell.com.au/"
+  },
+  "dns_propagation": "Google Public DNS confirms new A and CNAME. Local resolver still uses old A during propagation. No system DNS settings changed.",
+  "production_deployed": true,
+  "remaining": [
+    "Final normal-browser/domain route check after DNS cache updates",
+    "Elsa to confirm test email receipt",
+    "Optional live Analytics Realtime confirmation and Google Rich Results URL test",
+    "Protected production-branch settings review",
+    "Older articles editorial work deferred by user; source backups retained"
+  ]
+}

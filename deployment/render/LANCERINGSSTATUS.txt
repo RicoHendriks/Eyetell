@@ -1,49 +1,36 @@
-LANCERINGSSTATUS EYETELL
-Bijgewerkt 3 december 2026.
+EYETELL LIVEGANG, 3 DECEMBER 2026
 
-AFGEROND
-- Elsa eigenaar van EyetellStudio/Eyetell. RicoHendriks heeft schrijfrechten. ChatGPT-koppeling beperkt tot deze repository.
-- Vaste Render-testwebsite actief op https://eyetell-sandbox.onrender.com vanuit sandbox. Automatische publicatie gecontroleerd.
-- Testwebsite noindex op HTML en via X-Robots-Tag. Geen productiesitemap, Analytics of actieve Studio Ninja-verzending.
-- Overeenkomst verwerkt. Juridische pagina's van conceptstatus afgehaald.
-- Studio Ninja-dienstnamen en budgetkeuzes aangepast. Testlead 7162194 correct ontvangen. Meldingen staan aan.
-- GA4-property 448210022 en meet-ID G-WL2RL6JBJ9 in Elsa's account bevestigd. Toestemmingsgestuurde integratie voorbereid.
-- Search Console: Elsa eigenaar, Rico volledige toegang. Bestaande HTML-verificatie actief. Aanvullende DNS-verificatie geslaagd op 3 december 2026, door Google bevestigd.
-- Reviewbalk handmatig bijgewerkt: 5.0 uit 44, gecontroleerd 3 december 2026. Drie nieuwste citaten met bronvermelding. Mobiele bediening gecontroleerd.
+LIVEVERSIE
+https://eyetell.com.au/
+Elsa is eigenaar van EyetellStudio/Eyetell en de Render-account. Rico heeft technische schrijfrechten.
+Op expliciet verzoek van Rico live gezet. Productiebranch production bevat de goedgekeurde versie 51a6de7e9d3dd415de195b9a0230ed52a08dfd6e.
+Render-service srv-dc8bpntg1s2s739c1360, gekoppeld via de Eyetell Live Blueprint.
+Beide domeinen zijn geverifieerd en hebben een uitgegeven HTTPS-certificaat. www verwijst permanent naar het hoofddomein. De alternatieve live onrender.com-link is uitgeschakeld.
 
-VOORBEREID
-- Productievoorbeeld wijst naar EyetellStudio/Eyetell, branch production, domein eyetell.com.au.
-- Render-redirects met bestaande bestemmingen en ankers gecontroleerd. Aantallen en resterende oude URL's staan in redirect-validation.json en remaining-old-urls.csv.
-- Privacyredirect inbegrepen na afronding juridische teksten. Geen algemene redirect naar Home.
-- Productiebuild blijft geblokkeerd totdat de geteste versie expliciet is goedgekeurd.
+GECONTROLEERD
+Alle 36 inhoudspagina's geven HTTP 200 op Render en stemmen exact overeen met de goedgekeurde bron.
+Alle 82 logische redirectbestemmingen geven de bedoelde 301. In Render zijn 138 regels geconfigureerd inclusief slashvarianten.
+Productie bevat geen noindex/nofollow-beperking, laat crawlen toe en biedt de sitemap aan. Alle pagina's hebben passende canonicals en gestructureerde gegevens.
+Normale DNS-cache kan tijdelijk nog naar het oude adres wijzen. Google Public DNS bevestigt het nieuwe adres. De serverchecks zijn met direct Render-adres uitgevoerd, met volledige HTTPS-certificaat- en hostnaamcontrole. Dit omzeilt geen browserwaarschuwingen en wijzigt geen DNS-instellingen op de computer.
 
-NOG TE DOEN VOOR LIVEGANG
-- Ontvangst van testmelding in Elsa's eigen mailbox bevestigen.
-- Resterende oudere artikelen en archieven beoordelen voor behoud, passende samenvoeging of bewuste verwijdering. De 38 overige portfoliofilms zijn aanwezig als afspeelbare portfolio-items en hebben passende ankerredirects voorbereid.
-- Search Console-DNS-record behouden tijdens de verhuizing. Bestaande property en zoekhistorie blijven in gebruik. Bing Webmaster Tools is op expliciet verzoek van Rico overgeslagen en is geen lanceringsvoorwaarde.
-- Productiebranch en passende toegangsbeveiliging instellen bij de goedgekeurde release.
-- Expliciet akkoord op geteste versie vastleggen, daarna productie-service aanmaken en redirects instellen.
-- Huidige WordPress-site en media back-uppen. DNS pas omschakelen in de afgesproken lanceringsstap. E-mailrecords behouden.
-- Op echt domein indexatie, sitemap, canonicals, 301-responsen, Analytics na toestemming, formulier en mobiele weergave controleren.
-- Goedgekeurde livecommit vastleggen voor herstel.
+DOMEIN EN HERSTEL
+Gewijzigd: A @ van 45.76.123.253 naar 216.24.57.1, TTL 600. CNAME www van eyetell.com.au. naar eyetell-live.onrender.com., TTL 3600.
+E-mail-, TXT-, naamserver- en overige records zijn niet gewijzigd. Oude hosting niet verwijderd.
+Herstelroute: zet alleen die twee website-records terug naar hun oude waarden. Houd rekening met DNS-cache. Originele bronexport en DNS-baseline lokaal bewaard in work/live-launch-dec03.
 
-UITGESTELD
-- Automatische Google-reviewkoppeling na afgewezen API-aanvraag. Geen betaalde alternatieve koppeling geactiveerd. Handmatige reviewbalk blijft zichtbaar.
+TESTOMGEVINGEN
+https://eyetell-sandbox.onrender.com blijft noindex, met Analytics en formulierverzending uitgeschakeld.
+https://ricohendriks.github.io/Eyetell/ blijft voorlopig de bestaande extra preview.
+Nieuwe inhoudelijke wijzigingen eerst op sandbox bekijken. Alleen na Rico's akkoord naar production overnemen. Productie nooit blind vanuit sandbox herstellen of force-pushen.
 
-Dit is een voortgangsoverzicht, geen onafhankelijk juridisch oordeel. Er is nog geen productiebranch aangemaakt en geen website- of e-mail-DNS omgezet.
+BEWAARDE OUDE INHOUD
+Op expliciete keuze van Rico zijn 14 oudere artikelen voorlopig alleen als bron bewaard. Ze zijn niet als pagina gepubliceerd en geven op de nieuwe host een echte 404. Vijf oude auteurs-/categoriearchieven zijn evenmin gepubliceerd. Geen algemene redirect naar Home toegevoegd. De bronbestanden en oude hosting blijven behouden.
 
-BEOORDELING OUDE INHOUD, 3 DECEMBER 2026
-23 URL's beoordeeld. Vier extra samenvoegingen voorbereid: blogcategorie, industriele klantcases, company-overview-planning en voorbereiding op de videoshoot.
-Rico kiest: 14 overige artikelen eerst alleen bewaren en later uitwerken. De originele teksten en URL's zijn met controlecodes opgeslagen in deployment/migration/legacy-content, buiten de website-uitvoer. Deze bronbackup is geen publicatie en houdt oude URL's na de hostingomzetting niet vanzelf bereikbaar.
-Vijf auteurs-/categoriearchieven vragen nog een definitieve beslissing. Voor de 14 artikelen moet vóór de domeinomzetting alsnog een publieke behouds- of verwijderingskeuze worden uitgevoerd. De huidige site is niet gewijzigd.
-Details: legacy-url-assessment.csv en legacy-url-assessment.json.
-
-TECHNISCHE CONTROLE, 3 DECEMBER 2026
-- Alle 36 openbare inhoudspagina's in de livebron staan indexatie toe. Productie-robots.txt laat crawlen toe en verwijst naar de productiesitemap.
-- Acht blogs en het blogoverzicht hebben nu absolute canonicals op https://eyetell.com.au. Metadata, social images, lokale bestanden en interne verwijzingen gecontroleerd.
-- 44 HTTP-controles op de Render-testwebsite geslaagd: pagina's, geselecteerde kritieke bestanden, noindex op bereikbare resources, echte 404's en afwezigheid van productieformulier en gestructureerde gegevens in de testuitvoer.
-- Rich-resultbroncontrole: LocalBusiness, breadcrumbs, artikelen en acht VideoObject-markeringen. JSON syntactisch geldig en gecontroleerde verplichte velden aanwezig. Dit is geen officiële Google Rich Results Test of garantie op vertoning. Die URL-test volgt op de daadwerkelijke productieversie. Geen zelfdienende reviewsterren, Product/Merchant-markering of verouderde sitelinks search box toegevoegd.
-- Mobiel 390x844: menu standaard gesloten, opent en sluit. Contactreviews staan statisch tussen de contactgegevens. Geen horizontale overflow in deze controle.
-- Mobiele header sluit met de navigatie aan op de viewport. Mobiele en 1920px desktopvideo spelen gemute en in een loop. BTS-clip in beeld speelt af. Geen wijziging in videokwaliteit aangebracht. Beide hero-bestanden hebben fast-start-metadata vooraan.
-- Analytics-toestemmingstests geslaagd, inclusief afwijzen, intrekken en blokkering op previews.
-- Geen Lighthouse/PageSpeed-score of Google rich-results-validatieresultaat geclaimd. Werkelijke prestaties blijven afhankelijk van apparaat, verbinding en uiteindelijke hosting.
+VOOR DE VERVOLGCONTROLE
+- Nieuwe site via gewone domeinroute in browser controleren zodra lokale DNS-cache is bijgewerkt.
+- Elsa bevestigt ontvangst van de reeds ontvangen Studio Ninja-testlead in haar mailbox. Lead 7162194 bevat de juiste antwoorden. Geen extra testaanvraag verstuurd bij deze livegang.
+- GA4 meet-ID en toestemming zijn voorbereid en getest. Nieuwe live-events in Realtime nog bevestigen.
+- Google Rich Results URL-test, sitemapindiening en Search Console-monitoring afronden zodra Google de nieuwe domeinroute gebruikt.
+- Productiebranchbescherming nog beoordelen. Er is geen bescherming ingesteld of abonnement aangeschaft.
+- Eventuele laatste visuele details en oudere artikelen later uitwerken.
+- Bing is op verzoek overgeslagen. Automatische Google-reviews uitgesteld. Handmatige reviewbalk blijft actief met de gecontroleerde stand.
