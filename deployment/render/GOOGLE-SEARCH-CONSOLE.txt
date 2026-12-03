@@ -1,0 +1,14 @@
+SEARCH CONSOLE, GECONTROLEERD 3 DECEMBER 2026
+Property: https://eyetell.com.au/
+Elsa is geverifieerd eigenaar. Rico heeft volledige toegang tot de bestaande property.
+Google bevestigt nu twee verificatiemethoden: HTML file Successfully verified en Domain name provider Successfully verified.
+De bestaande property blijft behouden. Geen nieuwe property of adreswijziging aangemaakt, geen sitemap opnieuw ingediend.
+DNS-verificatie gebruikt het al eerder toegevoegde TXT-record. Tijdens deze controle zijn geen DNS-records, website-inhoud, gebruikersrechten of e-mailinstellingen gewijzigd.
+
+BIJ DE LIVEGANG
+- Houd het geverifieerde TXT-record in stand.
+- Behoud de bestaande Search Console-property en gebruikers.
+- Controleer de nieuwe productiepagina's op canonicals en indexeerbaarheid.
+- Dien pas na omschakeling de echte productiesitemap in. Nooit de testsitemap indienen.
+- Vergelijk verkeer en indexatie met de bestaande site en volg 404's en redirects.
+- Het domein blijft gelijk, dus geen adreswijziging aanvragen.
