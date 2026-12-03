@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-12-03",
+  "production_pages": 36,
+  "errors": [],
+  "warnings": [],
+  "schema_types": {
+    "LocalBusiness": 36,
+    "WebSite": 36,
+    "WebPage": 30,
+    "ImageObject": 36,
+    "BreadcrumbList": 35,
+    "VideoObject": 8,
+    "ContactPage": 1,
+    "BlogPosting": 6,
+    "CollectionPage": 4,
+    "ItemList": 3,
+    "Article": 2,
+    "AboutPage": 1,
+    "Person": 1,
+    "Service": 8
+  },
+  "google_rich_results_test_run": false,
+  "note": "Source validation, not a Google eligibility guarantee. Preview remains noindex.",
+  "http_checks": 44,
+  "http_failures": 0,
+  "bing": "Skipped at user request",
+  "mobile": {
+    "viewport": "390x844",
+    "menu_closed_by_default": true,
+    "menu_open_close_verified": true,
+    "contact_review_position": "static",
+    "hero_bottom": 844,
+    "horizontal_overflow": false,
+    "hero_video_ready_state": 4,
+    "bts_video_ready_state": 4
+  },
+  "desktop": {
+    "viewport": "1920x1080",
+    "hero_video_ready_state": 4,
+    "hero_video_loop": true
+  },
+  "consent_tests": "Passed: no measurement before consent, rejection, revocation, preview isolation",
+  "lighthouse_run": false,
+  "production_not_deployed": true
+}
